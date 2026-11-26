@@ -1,0 +1,39 @@
+---
+slug: "explorer-and-cat-in-a-floating-eco-city"
+title: "Explorer and Cat in a Floating Eco-City"
+media_type: "video"
+model: "minimax-h3"
+model_name: "MiniMax H3"
+provider: "MiniMax"
+categories: ["cinematic", "nature", "sci-fi"]
+featured: false
+ahaprompt_url: "https://ahaprompt.app/prompt/explorer-and-cat-in-a-floating-eco-city?utm_source=github&utm_medium=awesome-ai-prompts"
+source_url: "https://x.com/AiMeowing/status/2082937573559722460"
+created_at: "2026-08-05"
+---
+
+[← Back to Home](../../../README.md) · [More MiniMax H3 Prompts](../../../models/minimax-h3.md)
+
+# Explorer and Cat in a Floating Eco-City
+
+[![Try in Molyin](https://img.shields.io/badge/⚡_Try_This_Prompt_in_Molyin-6D28D9?style=for-the-badge)](https://molyin.com/try?type=video&model=minimax-h3&prompt=Ultra+cinematic+AAA+adventure+game+trailer%2C+one+continuous+seamless+camera+shot%2C+Unreal+Engine+5+quality%2C+hyper+realistic%2C+60+FPS%2C+cinematic+lighting%2C+premium+animation%2C+realistic+physics%2C+smooth+transitions%2C+no+text%2C+no+logo.++The+camera+begins+behind+a+young+silver-haired+explorer+and+his+fluffy+orange+cat+standing+together+on+a+giant+ancient+tree+branch+overlooking+a+breathtaking+futuristic+nature+city+in+the+year+2100.+Giant+waterfalls+flow+through+floating+islands%2C+enormous+glowing+trees+surround+eco-friendly+futuristic+towers%2C+flying+drones+move+naturally+between+the+trees%2C+distant+floating+platforms+connect+the+landscape%2C+soft+volumetric+sunlight+fills+the+valley%2C+leaves+gently+drift+through+the+air%2C+birds+fly+across+the+sky%2C+mist+slowly+rolls+through+the+forest.++Far+away%2C+a+colossal+ancient+guardian+peacefully+walks+through+the+valley+between+giant+trees%2C+partially+hidden+by+fog%2C+creating+mystery+and+wonder.++The+explorer+and+his+cat+quietly+observe+the+distant+guardian.++After+two+seconds%2C+the+explorer+slowly+raises+his+left+hand.++He+gently+touches+the+glowing+wrist+device+on+his+arm.++A+soft+circular+pulse+of+blue+light+expands+through+the+air.++Elegant+transparent+holographic+interface+panels+smoothly+appear+around+him+with+premium+glass+animation.++The+interface+feels+futuristic%2C+clean+and+luxurious.++Panels+gracefully+float+into+position+using+smooth+spring+motion.++Explorer+Inventory.++Adventure+Gear.++Explorer+Suit.++Accessories.++Energy+Tools.++Skills.++Artifacts.++Companion+Gear.++Quest+Journal.++Player+Statistics.++Beautiful+holographic+cards+slowly+rotate+in+space.++Crystal+accessories+sparkle.++Energy+gadgets+softly+glow.++Explorer+suit+pieces+rotate+in+three+dimensions.++Energy+bow+slowly+turns+with+animated+light+effects.++The+cursor+appears+naturally+with+smooth+realistic+movement.++It+selects+the+glowing+Energy+Bow.++The+selected+card+enlarges+slightly.++The+bow+transforms+into+blue+light+particles+and+gracefully+flies+onto+the+explorer%27s+b&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=prompt-minimax-h3) [![AhaPrompt](https://img.shields.io/badge/▶_Watch_HD_Video_on_AhaPrompt-111827?style=for-the-badge)](https://ahaprompt.app/prompt/explorer-and-cat-in-a-floating-eco-city?utm_source=github&utm_medium=awesome-ai-prompts)
+
+## Preview
+
+<a href="https://ahaprompt.app/prompt/explorer-and-cat-in-a-floating-eco-city?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/prompt-images/import-1785892405849-ekms45.jpg" width="520" alt="Explorer and Cat in a Floating Eco-City" /></a>
+
+> 🎬 Video preview (0:43). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/explorer-and-cat-in-a-floating-eco-city?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+
+## Prompt
+
+```text
+Ultra cinematic AAA adventure game trailer, one continuous seamless camera shot, Unreal Engine 5 quality, hyper realistic, 60 FPS, cinematic lighting, premium animation, realistic physics, smooth transitions, no text, no logo.  The camera begins behind a young silver-haired explorer and his fluffy orange cat standing together on a giant ancient tree branch overlooking a breathtaking futuristic nature city in the year 2100. Giant waterfalls flow through floating islands, enormous glowing trees surround eco-friendly futuristic towers, flying drones move naturally between the trees, distant floating platforms connect the landscape, soft volumetric sunlight fills the valley, leaves gently drift through the air, birds fly across the sky, mist slowly rolls through the forest.  Far away, a colossal ancient guardian peacefully walks through the valley between giant trees, partially hidden by fog, creating mystery and wonder.  The explorer and his cat quietly observe the distant guardian.  After two seconds, the explorer slowly raises his left hand.  He gently touches the glowing wrist device on his arm.  A soft circular pulse of blue light expands through the air.  Elegant transparent holographic interface panels smoothly appear around him with premium glass animation.  The interface feels futuristic, clean and luxurious.  Panels gracefully float into position using smooth spring motion.  Explorer Inventory.  Adventure Gear.  Explorer Suit.  Accessories.  Energy Tools.  Skills.  Artifacts.  Companion Gear.  Quest Journal.  Player Statistics.  Beautiful holographic cards slowly rotate in space.  Crystal accessories sparkle.  Energy gadgets softly glow.  Explorer suit pieces rotate in three dimensions.  Energy bow slowly turns with animated light effects.  The cursor appears naturally with smooth realistic movement.  It selects the glowing Energy Bow.  The selected card enlarges slightly.  The bow transforms into blue light particles and gracefully flies onto the explorer's back.  A quiver of glowing energy arrows materializes beside it.  Next the explorer suit activates.  Shoulder pieces.  Chest protection.  Explorer gloves.  Travel boots.  Utility belt.  Crystal rings.  Energy necklace.  Each item gently assembles onto the explorer with elegant magnetic energy effects.  Blue energy flows through every piece as it activates.  The cat watches curiously.  The cursor opens Companion Gear.  A lightweight explorer harness, glowing collar, utility backpack and protective accessories gently assemble onto the cat.  The cat happily stretches, shakes its body and looks proudly toward the valley.  The holographic interface slowly dissolves into glowing particles.  The environment becomes quiet again.  The explorer reaches for the glowing Energy Bow.  The cat lowers into an excited ready position.  They exchange a quick glance.  Without hesitation they begin running together across the giant tree branch.  The camera follows closely from behind with cinematic motion.  At the edge of the branch they leap together into the breathtaking futuristic valley.  The explorer's cape flows dramatically in the wind.  The cat glides gracefully beside him.  Leaves swirl around them.  Flying drones pass overhead.  The waterfalls rush below.  The camera follows their descent through the incredible landscape.  In the distance, the colossal guardian slowly turns its head after sensing their arrival.  The adventure has only just begun.  Fade to black.  Premium PlayStation first-party game trailer quality.  Natural facial animation.  Realistic cloth simulation.  Dynamic hair physics.  Cinematic camera movement.  AAA environmental storytelling.  Award-winning game cinematic.  Seamless single take.  No combat.  No violence.  Focus on exploration, discovery and adventure.
+```
+
+## Metadata
+
+- **Model:** [MiniMax H3](../../../models/minimax-h3.md) (MiniMax)
+- **Media Type:** `video`
+- **Categories:** `Cinematic`, `Nature`, `Sci-Fi`
+- **Full Page:** [AhaPrompt](https://ahaprompt.app/prompt/explorer-and-cat-in-a-floating-eco-city?utm_source=github&utm_medium=awesome-ai-prompts)
+- **Original Source:** https://x.com/AiMeowing/status/2082937573559722460

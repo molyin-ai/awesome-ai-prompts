@@ -1,0 +1,109 @@
+---
+slug: "three-micro-episodes-of-love-and-conflict"
+title: "Three Micro-Episodes of Love & Conflict"
+media_type: "video"
+model: "seedance"
+model_name: "Seedance 2.0"
+provider: "ByteDance"
+categories: ["cinematic", "dramatic", "realistic", "short-film"]
+featured: false
+ahaprompt_url: "https://ahaprompt.app/prompt/three-micro-episodes-of-love-and-conflict?utm_source=github&utm_medium=awesome-ai-prompts"
+source_url: "https://x.com/songguoxiansen/status/2021918709573652649"
+created_at: "2026-07-26"
+---
+
+[← Back to Home](../../../README.md) · [More Seedance 2.0 Prompts](../../../models/seedance.md)
+
+# Three Micro-Episodes of Love & Conflict
+
+[![Try in Molyin](https://img.shields.io/badge/⚡_Try_This_Prompt_in_Molyin-6D28D9?style=for-the-badge)](https://molyin.com/try?type=video&model=seedance-2.0&prompt=Video+prompts+Theme%3A+Classic+fight+between+young+and+beautiful+men+and+women+-+modern+short+drama%0ALength%3A+15+seconds+Aspect+ratio%3A+16%3A9+---%0A%0AVersion+1%3A+CEO%27s+sadistic+love+-+misunderstanding+and+breakup+%28melodramatic%29+Seedance+2.0+Prompts%0A15-second+modern+short+drama%2C+luxurious+CEO+office+scene%2C+cool+color+tone+and+high-end+feel.%0A%0A0-3+seconds%3A+Medium+shot.+A+young+man+in+a+bespoke+suit+sits+in+a+leather+executive+chair%2C+his+face%0Acold+and+his+eyes+indifferent.+A+beautiful+girl+in+a+white+dress+stands+before+him%2C+her+eyes+red+and%0Abrimming+with+tears.+The+man+speaks%2C+%22I+gave+you+a+chance%2C%22+his+voice+low+and+cold.%0A%0A4-8+seconds%3A+The+girl%27s+voice+trembles%2C+%22What+chance+did+you+give+me%3F+You+never+trusted+me+from+the%0Abeginning%21%22+She+turns+to+leave%2C+but+the+man+suddenly+stands+up+and+grabs+her+wrist.+The+camera%0Afollows+their+struggle%2C+forcing+the+girl+to+turn+back.+They+are+extremely+close%2C+their+breaths%0Amingling.+A+flicker+of+hesitation+flashes+in+the+girl%27s+eyes%2C+quickly+replaced+by+stubbornness.%0A%0A9-12+seconds%3A+The+man+stares+into+the+girl%27s+eyes%2C+his+voice+low%2C+%22So%2C+are+you+still+going+to%0Aleave%3F%22+The+girl+bites+her+lip%2C+%22Go...where+else+can+I+go%3F%22+She+cruelly+shakes+off+his+hand+and%0Aturns+to+run.+The+man+reaches+out+to+grab+her+but+grasps+only+air%2C+his+hand+frozen+in+mid-air.%0A%0A13-15+seconds%3A+The+camera+follows+the+girl+as+she+rushes+out+of+the+office.+She+wiped+away+tears+in%0Afront+of+the+elevator%2C+but+the+tears+wouldn%27t+stop+flowing.+As+the+elevator+doors+slowly+closed%2C+she%0Acrouched+down%2C+buried+her+face+in+her+arms%2C+and+sobbed.+The+final+frame+of+the+scene+was+a+close-up%0Aof+the+elevator+numbers+dropping+from+15%2C+accompanied+by+a+low%2C+sorrowful+piano+background+music.%0A%0A---+Version+Two%3A+School+Beauty%27s+Pursuit+of+Love+-+A+Rainy+Confession+%28Sweet+and+Heartbreaking%0AYouth%29+Seedance+2.0+Prompt%3A+A+15-second+modern+campus+short+drama%2C+set+in+a+rainy+night+classroom%0Acorridor%2C+with+a+cool+blue-toned+rainy+night+atmosphere.%0A%0A0-3+seconds%3A+Fixed+shot.+Heavy+rain+pours+outside+the+cla&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=prompt-seedance) [![AhaPrompt](https://img.shields.io/badge/▶_Watch_HD_Video_on_AhaPrompt-111827?style=for-the-badge)](https://ahaprompt.app/prompt/three-micro-episodes-of-love-and-conflict?utm_source=github&utm_medium=awesome-ai-prompts)
+
+## Preview
+
+<a href="https://ahaprompt.app/prompt/three-micro-episodes-of-love-and-conflict?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/prompt-images/seedance-1785064066386-kpkmdq.jpg" width="520" alt="Three Micro-Episodes of Love & Conflict" /></a>
+
+> 🎬 Video preview (0:15). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/three-micro-episodes-of-love-and-conflict?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+
+## Prompt
+
+```text
+Video prompts Theme: Classic fight between young and beautiful men and women - modern short drama
+Length: 15 seconds Aspect ratio: 16:9 ---
+
+Version 1: CEO's sadistic love - misunderstanding and breakup (melodramatic) Seedance 2.0 Prompts
+15-second modern short drama, luxurious CEO office scene, cool color tone and high-end feel.
+
+0-3 seconds: Medium shot. A young man in a bespoke suit sits in a leather executive chair, his face
+cold and his eyes indifferent. A beautiful girl in a white dress stands before him, her eyes red and
+brimming with tears. The man speaks, "I gave you a chance," his voice low and cold.
+
+4-8 seconds: The girl's voice trembles, "What chance did you give me? You never trusted me from the
+beginning!" She turns to leave, but the man suddenly stands up and grabs her wrist. The camera
+follows their struggle, forcing the girl to turn back. They are extremely close, their breaths
+mingling. A flicker of hesitation flashes in the girl's eyes, quickly replaced by stubbornness.
+
+9-12 seconds: The man stares into the girl's eyes, his voice low, "So, are you still going to
+leave?" The girl bites her lip, "Go...where else can I go?" She cruelly shakes off his hand and
+turns to run. The man reaches out to grab her but grasps only air, his hand frozen in mid-air.
+
+13-15 seconds: The camera follows the girl as she rushes out of the office. She wiped away tears in
+front of the elevator, but the tears wouldn't stop flowing. As the elevator doors slowly closed, she
+crouched down, buried her face in her arms, and sobbed. The final frame of the scene was a close-up
+of the elevator numbers dropping from 15, accompanied by a low, sorrowful piano background music.
+
+--- Version Two: School Beauty's Pursuit of Love - A Rainy Confession (Sweet and Heartbreaking
+Youth) Seedance 2.0 Prompt: A 15-second modern campus short drama, set in a rainy night classroom
+corridor, with a cool blue-toned rainy night atmosphere.
+
+0-3 seconds: Fixed shot. Heavy rain pours outside the classroom, raindrops patter against the
+windowpanes. A handsome boy in a white shirt stands in the shadows of the corridor, pacing nervously
+back and forth, clutching a pink letter. In the distance, a pretty girl with a high ponytail walks
+slowly towards them. The camera shakes slightly with each step she takes to create tension.
+
+4-8 seconds: The girl approaches the boy. He takes a few deep breaths, raises his hand as if to hand
+her the letter, then pulls it back. The girl stops in front of him, tilts her head, and smiles, "Did
+you need something?" The boy stammers, "I...I..." Before he can finish, the bell rings, startling
+them both. The corridor lights flicker. 9-12 seconds: The girl glances at the time, "Class is about
+to start, let's talk about it next time," and turns to leave. The boy musters his courage, "Wait!"
+He grabs her wrist, and they both freeze. Only the sound of rain and their breathing fills the
+corridor. The boy looks down, his cheeks flushed, "This letter." "...Here you go," the girl paused,
+looking down at the letter;
+
+13-15 seconds: the camera slowly zooms in on the girl's face, a sweet smile slowly spreading across
+her lips, starlight twinkling in her eyes. The final shot freezes on the moment she takes the
+letter—a ray of sunlight suddenly streams in through the rain-soaked window, illuminating the two of
+them, the scene ending amidst a gentle piano melody and the soft sound of rain. ---
+
+Version Three: Best Friend's Betrayal - Face-to-Face Confrontation (Satisfying Read) Seedance 2.0
+Prompt: 15-second modern short drama, upscale restaurant scene, warm gold tones contrasting with a
+cold mood.
+
+0-3 seconds: Medium shot, fixed angle. A beautiful girl is celebrating her birthday with friends,
+raising a glass and laughing joyfully. Suddenly, the restaurant door is pushed open—her most trusted
+best friend walks in arm-in-arm with her boyfriend. The laughter stops abruptly, and the girl's
+hand, holding the glass, freezes in mid-air, her smile captivated.
+
+4-8 seconds: The best friend's expression becomes awkward upon seeing the girl. She tries to pull
+her boyfriend to move to another seat, but he shakes her hand and walks straight to the girl,
+placing a gift box in front of her and saying "Happy Birthday." The best friend's face turns pale.
+The girl looks at her boyfriend, then at her best friend, finally focusing on their hands—the best
+friend is wearing the same bracelet her boyfriend said he "lost" a few days ago.
+
+9-12 seconds: The girl doesn't speak, but quietly picks up her glass and drinks it all in one gulp.
+Then she stands up and walks to her best friend. Everyone holds their breath, waiting. The girl
+smiles and slowly pours the wine onto her best friend's limited-edition bag. The best friend's eyes
+widen, as if she's about to scream. The girl holds her shoulder;
+
+13-15 seconds: The girl leans close to her best friend's ear and whispers, "Next time you're
+cheating, remember to hide what you shouldn't show first." The best friend turns pale, and the girl
+turns and leaves gracefully. The camera pulls back to show the best friend standing there stiffly,
+her boyfriend full of regret, ending with a low background music and whispers around them.
+```
+
+## Metadata
+
+- **Model:** [Seedance 2.0](../../../models/seedance.md) (ByteDance)
+- **Media Type:** `video`
+- **Categories:** `Cinematic`, `Dramatic`, `Realistic`, `Short Film`
+- **Full Page:** [AhaPrompt](https://ahaprompt.app/prompt/three-micro-episodes-of-love-and-conflict?utm_source=github&utm_medium=awesome-ai-prompts)
+- **Original Source:** https://x.com/songguoxiansen/status/2021918709573652649

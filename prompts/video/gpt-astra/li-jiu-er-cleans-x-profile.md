@@ -1,0 +1,379 @@
+---
+slug: "li-jiu-er-cleans-x-profile"
+title: "Li Jiu Er Cleans X Profile"
+media_type: "video"
+model: "gpt-astra"
+model_name: "GPT-6 Astra"
+provider: "OpenAI"
+categories: ["animation", "cartoon", "digital-art"]
+featured: false
+ahaprompt_url: "https://ahaprompt.app/prompt/li-jiu-er-cleans-x-profile?utm_source=github&utm_medium=awesome-ai-prompts"
+source_url: "https://x.com/Chengzilhy/status/2096842636074312057"
+created_at: "2026-09-09"
+---
+
+[← Back to Home](../../../README.md) · [More GPT-6 Astra Prompts](../../../models/gpt-astra.md)
+
+# Li Jiu Er Cleans X Profile
+
+[![Try in Molyin](https://img.shields.io/badge/⚡_Try_This_Prompt_in_Molyin-6D28D9?style=for-the-badge)](https://molyin.com/try?type=video&prompt=%E3%80%90%E5%8F%82%E8%80%83%E5%9B%BE%E5%AE%9A%E4%B9%89%E3%80%91%0AImage1%EF%BC%9D%E6%9D%8E%E9%9F%AD%E4%BA%8C%E5%8D%A1%E9%80%9A%E8%A7%92%E8%89%B2%EF%BD%9C%E5%94%AF%E4%B8%80%E8%A7%92%E8%89%B2%E5%8F%82%E8%80%83%0A%0AImage1+%E6%98%AF%E6%95%B4%E6%AE%B5%E8%A7%86%E9%A2%91%E4%B8%AD%E5%94%AF%E4%B8%80%E4%B8%94%E6%9C%80%E9%AB%98%E4%BC%98%E5%85%88%E7%BA%A7%E7%9A%84%E4%BA%BA%E7%89%A9%E8%BA%AB%E4%BB%BD%E3%80%81%E8%84%B8%E9%83%A8%E3%80%81%E5%8F%91%E5%9E%8B%E3%80%81%E6%9C%8D%E8%A3%85%E4%B8%8E%E7%94%BB%E9%A3%8E%E5%8F%82%E8%80%83%E3%80%82%0A%0A%E5%85%A8%E7%A8%8B%E4%B8%A5%E6%A0%BC%E4%BF%9D%E6%8C%81+Image1+%E4%B8%AD%E6%9D%8E%E9%9F%AD%E4%BA%8C%E7%9A%84%EF%BC%9A%0A%0A%E5%8F%AF%E8%BE%A8%E8%AF%86%E8%84%B8%E9%83%A8%E7%89%B9%E5%BE%81%0A%E4%BA%94%E5%AE%98%E6%AF%94%E4%BE%8B%0A%E7%9F%AD%E5%8F%91%0A%E9%BB%91%E6%A1%86%E7%9C%BC%E9%95%9C%0A%E6%B7%B1%E8%89%B2%E7%9F%AD%E8%A2%96%E4%B8%8A%E8%A1%A3%0A%E6%B7%B1%E8%89%B2%E9%95%BF%E8%A3%A4%0A%E9%BB%91%E8%89%B2%E9%9E%8B%E5%AD%90%0A%E6%89%81%E5%B9%B3%E7%AE%80%E6%B4%81%E7%9A%84%E5%8D%A1%E9%80%9A%E6%8F%92%E7%94%BB%E8%B4%A8%E6%84%9F%0A%E7%90%86%E6%80%A7%E3%80%81%E8%BD%BB%E6%9D%BE%E3%80%81%E5%B8%A6%E4%B8%80%E7%82%B9%E5%B9%BD%E9%BB%98%E6%84%9F%E7%9A%84%E6%B0%94%E8%B4%A8%0A%0A%E7%A6%81%E6%AD%A2%EF%BC%9A%0A%0A%E7%9C%9F%E4%BA%BA%E5%8C%96%0A3D%E5%8C%96%0A%E5%88%AB%E4%BA%BA%E5%8C%96%0A%E6%94%B9%E5%8F%91%E5%9E%8B%0A%E6%94%B9%E6%9C%8D%E8%A3%85%0A%E6%94%B9%E7%94%BB%E9%A3%8E%0AImage2%EF%BC%9DX%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%88%AA%E5%9B%BE%EF%BD%9C%E5%94%AF%E4%B8%80%E8%83%8C%E6%99%AF%E4%B8%8E%E5%B8%83%E5%B1%80%E5%8F%82%E8%80%83%0A%0AImage2+%E6%98%AF%E6%95%B4%E6%AE%B5%E8%A7%86%E9%A2%91%E5%94%AF%E4%B8%80%E7%9A%84%E8%83%8C%E6%99%AF%E3%80%81UI%E3%80%81%E7%89%88%E5%BC%8F%E4%B8%8E%E6%9E%84%E5%9B%BE%E5%8F%82%E8%80%83%E3%80%82%0A%0A%E4%B8%A5%E6%A0%BC%E4%BF%9D%E6%8C%81+Image2+%E4%B8%AD%E7%9A%84%EF%BC%9A%0A%0A%E9%A1%B6%E9%83%A8%E6%A8%AA%E5%B9%85%E5%9B%BE%E7%89%87%0A%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%E7%9A%84%E4%BD%8D%E7%BD%AE%0A%E7%99%BD%E8%89%B2+UI+%E8%83%8C%E6%99%AF%0A%E6%89%80%E6%9C%89%E6%8C%89%E9%92%AE%0A%E5%9B%BE%E6%A0%87%0A%E9%A1%B5%E9%9D%A2%E7%BB%93%E6%9E%84%0A%E7%95%99%E7%99%BD%0A%E9%A2%9C%E8%89%B2%0A%E6%AF%94%E4%BE%8B%0A%0A%E6%95%B4%E6%AE%B5%E8%A7%86%E9%A2%91%E9%87%8C%EF%BC%8C%E7%9B%B8%E6%9C%BA%E5%AE%8C%E5%85%A8%E5%9B%BA%E5%AE%9A%E3%80%82%0A%0AX+%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E4%BB%8E%E7%AC%AC%E4%B8%80%E5%B8%A7%E5%88%B0%E6%9C%80%E5%90%8E%E4%B8%80%E5%B8%A7%E5%A7%8B%E7%BB%88%E4%BF%9D%E6%8C%81%E6%AD%A3%E9%9D%A2%E3%80%81%E6%B0%B4%E5%B9%B3%E3%80%81%E5%85%A8%E5%B1%8F%E5%9B%BA%E5%AE%9A%EF%BC%8C%E9%A1%B5%E9%9D%A2%E5%9B%9B%E8%BE%B9%E5%A7%8B%E7%BB%88%E4%B8%8E%E8%A7%86%E9%A2%91%E7%94%BB%E6%A1%86%E5%B9%B3%E8%A1%8C%E3%80%82%0A%0A%E7%A6%81%E6%AD%A2%E5%AF%B9%E6%95%B4%E4%B8%AA%E9%A1%B5%E9%9D%A2%E5%81%9A%E4%BB%BB%E4%BD%95%EF%BC%9A%0A%0A%E7%BC%A9%E6%94%BE%0A%E5%B9%B3%E7%A7%BB%0A%E6%97%8B%E8%BD%AC%0A%E5%80%BE%E6%96%9C%0A%E9%80%8F%E8%A7%86%E5%8F%98%E5%8C%96%0A%E9%87%8D%E6%9E%84%0A%0A%E7%A6%81%E6%AD%A2%E6%95%B4%E4%B8%AA%E4%B8%BB%E9%A1%B5%E5%90%91%E5%B7%A6%E6%88%96%E5%90%91%E5%8F%B3%E5%80%BE%E6%96%9C%E3%80%82%0A+%E7%A6%81%E6%AD%A2%E9%A1%B5%E9%9D%A2%E7%BC%A9%E5%B0%8F%E5%90%8E%E9%9C%B2%E5%87%BA%E6%96%B0%E7%9A%84%E5%A4%96%E9%83%A8%E7%81%B0%E8%89%B2%E8%83%8C%E6%99%AF%E3%80%82%0A%E9%99%A4%E6%8C%87%E5%AE%9A%E8%A1%A8%E6%BC%94%E5%A4%96%EF%BC%8CUI+%E5%92%8C%E8%83%8C%E6%99%AF%E4%B8%8D%E5%BE%97%E6%94%B9%E5%8F%98%E3%80%82%0A%0A%E3%80%90%E6%95%B4%E4%BD%93%E8%A6%81%E6%B1%82%E3%80%91%0A%0A%E7%94%9F%E6%88%90%E4%B8%80%E6%AE%B5+15+%E7%A7%92%E3%80%819%3A16+%E7%AB%96%E5%B1%8F%E3%80%81%E5%9B%BA%E5%AE%9A%E6%9C%BA%E4%BD%8D%E3%80%812D%E5%8D%A1%E9%80%9A%E5%8A%A8%E7%94%BB%E6%84%9F+%E7%9A%84%E7%9F%AD%E8%A7%86%E9%A2%91%E3%80%82%0A%0A%E6%95%B4%E6%AE%B5%E8%A7%86%E9%A2%91%E4%B8%AD%EF%BC%9A%0A%0A%E8%83%8C%E6%99%AF%E5%A7%8B%E7%BB%88%E6%98%AF+Image2+%E7%9A%84+X+%E4%B8%BB%E9%A1%B5%E6%88%AA%E5%9B%BE%0A%0A%E5%8A%A8%E8%B5%B7%E6%9D%A5%E7%9A%84%E5%8F%AA%E6%9C%89%E8%A7%92%E8%89%B2%E4%B8%8E%E8%A2%AB%E6%93%8D%E4%BD%9C%E7%9A%84%E6%96%87%E5%AD%97%0A%E8%A7%92%E8%89%B2%E4%B8%80%E5%BC%80%E5%A7%8B%E4%BD%8D%E4%BA%8E%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%E5%86%85%0A%E8%A7%92%E8%89%B2%E5%BD%A2%E8%B1%A1%E5%BF%85%E9%A1%BB%E6%9B%BF%E6%8D%A2%E4%B8%BA+Image1+%E7%9A%84%E6%9D%8E%E9%9F%AD%E4%BA%8C%E5%8D%A1%E9%80%9A%E5%BD%A2%E8%B1%A1%0A%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%E4%BD%8D%E7%BD%AE%E5%92%8C%E9%A1%B5%E9%9D%A2%E6%9C%AC%E8%BA%AB%E5%A7%8B%E7%BB%88%E4%B8%8D%E5%8F%98%0A%E6%95%B4%E4%BD%93%E8%8A%82%E5%A5%8F%E8%BD%BB%E5%BF%AB%E3%80%81%E6%B8%85%E6%99%B0%E3%80%81%E5%B8%A6%E4%B8%80%E7%82%B9%E5%96%9C%E5%89%A7%E6%84%9F%0A%E6%97%A0%E5%AF%B9%E7%99%BD%0A%E6%97%A0%E6%97%81%E7%99%BD%0A%E6%97%A0%E5%AF%B9%E8%AF%9D%E6%B0%94%E6%B3%A1%0A%E6%97%A0%E9%A2%9D%E5%A4%96%E5%AD%97%E5%B9%95%0A%E4%B8%8D%E6%96%B0%E5%A2%9E%E6%97%A0%E5%85%B3%E4%BA%BA%E7%89%A9%0A%E4%B8%8D%E6%96%B0%E5%A2%9E%E6%97%A0%E5%85%B3+logo%0A%E4%B8%8D%E6%96%B0%E5%A2%9E%E6%97%A0%E5%85%B3%E6%96%87%E5%AD%97%0A%E3%80%90%E6%97%B6%E9%97%B4%E8%BD%B4%E5%8A%A8%E4%BD%9C%E8%AE%BE%E8%AE%A1%E3%80%91%0A%E3%80%900.0%EF%BD%9E2.3+%E7%A7%92%E3%80%91%0A%E6%95%B4%E4%B8%AA+X+%E9%A1%B5%E9%9D%A2%E4%BF%9D%E6%8C%81%E5%AE%8C%E5%85%A8%E5%9B%BA%E5%AE%9A%E3%80%82%0A%0A%E5%8F%AA%E6%9C%89%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%E5%86%85%E9%83%A8%E5%BC%80%E5%A7%8B%E5%8A%A8%E8%B5%B7%E6%9D%A5%E3%80%82%0A%0A%E5%9C%86%E6%A1%86%E9%87%8C%E7%9A%84%E6%9D%8E%E9%9F%AD%E4%BA%8C%E5%85%88%E8%BD%BB%E5%BE%AE%E7%9C%A8%E7%9C%BC%EF%BC%8C%E8%A1%A8%E6%83%85%E8%87%AA%E7%84%B6%E5%B9%B3%E9%9D%99%E3%80%82%0A%0A%E7%84%B6%E5%90%8E%E5%BE%AE%E5%BE%AE%E8%BD%AC%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%9B%9B%E5%91%A8%E9%A1%B5%E9%9D%A2%EF%BC%8C%E6%8A%AC%E6%89%8B%E8%BD%BB%E8%BD%BB%E6%8E%A8%E4%B8%80%E4%B8%8B%E7%9C%BC%E9%95%9C%E3%80%82%0A%0A%E6%8E%A5%E7%9D%80%E4%BD%8E%E5%A4%B4%E7%9C%8B%E4%B8%80%E7%9C%BC%E9%A1%B5%E9%9D%A2%E4%B8%8A%E7%9A%84%E6%96%87%E5%AD%97%E5%86%85%E5%AE%B9%EF%BC%8C%E5%83%8F%E6%98%AF%E5%9C%A8%E8%A7%82%E5%AF%9F%E8%BF%99%E4%B8%AA%E4%B8%BB%E9%A1%B5%EF%BC%8C%E6%9C%80%E5%90%8E%E5%86%8D%E7%9C%8B%E5%90%91%E9%95%9C%E5%A4%B4%EF%BC%8C%E5%98%B4%E8%A7%92%E9%9C%B2%E5%87%BA%E4%B8%80%E7%82%B9%E2%80%9C%E6%88%91%E6%9C%89%E4%B8%BB%E6%84%8F%E4%BA%86%E2%80%9D%E7%9A%84%E6%B7%A1%E6%B7%A1%E7%AC%91%E6%84%8F%E3%80%82%0A%0A%E5%8A%A8%E4%BD%9C%E8%87%AA%E7%84%B6%E3%80%81%E5%85%8B%E5%88%B6%E3%80%81%E5%88%A9%E8%90%BD%E3%80%82%0A%0A%E4%B8%8D%E8%A6%81%E5%A4%B8%E5%BC%A0%E5%8F%98%E5%BD%A2%E3%80%82%0A%0A%E4%B8%8D%E8%A6%81%E5%A4%A7%E5%B9%85%E6%91%86%E5%8A%A8%E3%80%82%0A%0A%E3%80%902.3%EF%BD%9E4.0+%E7%A7%92%E3%80%91%0A%0A%E6%9D%8E%E9%9F%AD%E4%BA%8C%E5%8F%8C%E6%89%8B%E6%89%B6%E4%BD%8F%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%E8%BE%B9%E7%BC%98%EF%BC%8C%E6%8A%8A%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%E5%BD%93%E4%BD%9C%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%85%A5%E5%8F%A3%EF%BC%8C%E4%BB%8E%E9%87%8C%E9%9D%A2%E8%87%AA%E7%84%B6%E5%9C%B0%E9%92%BB%E5%87%BA%E6%9D%A5%E3%80%82%0A%0A%E5%8A%A8%E4%BD%9C%E9%A1%BA%E5%BA%8F%E6%B8%85%E6%A5%9A%E8%A1%A8%E7%8E%B0%E4%B8%BA%EF%BC%9A%0A%0A%E5%8F%8C%E6%89%8B%E6%89%B6%E4%BD%8F%E5%9C%86%E6%A1%86%0A%0A%E4%B8%8A%E5%8D%8A%E8%BA%AB%E5%85%88%E6%8E%A2%E5%87%BA%E6%9D%A5%0A%E4%B8%80%E5%8F%AA%E8%84%9A%E5%85%88%E8%B7%A8%E5%87%BA%E6%9D%A5%0A%E5%8F%A6%E4%B8%80%E5%8F%AA%E8%84%9A%E5%86%8D%E8%B7%9F%E5%87%BA%E6%9D%A5%0A%E4%BB%96%E8%87%AA%E7%84%B6%E5%9C%B0%E4%BB%8E%E5%A4%B4%E5%83%8F%E4%B8%AD%E5%87%BA%E6%9D%A5%0A%E6%9C%80%E5%90%8E%E6%9D%A5%E5%88%B0+X+%E9%A1%B5%E9%9D%A2%E4%B8%8B%E6%96%B9%E7%9A%84%E7%99%BD%E8%89%B2%E7%95%99%E7%99%BD%E5%8C%BA%E5%9F%9F%E4%B8%8A%0A%E8%90%BD%E5%9C%B0%E6%97%B6%E8%A7%92%E8%89%B2%E5%8A%A8%E4%BD%9C%E8%A6%81%E8%87%AA%E7%84%B6%E8%BD%BB%E5%B7%A7%EF%BC%8C%E6%89%8B%E8%87%82%E3%80%81%E8%BA%AB%E4%BD%93%E5%92%8C%E7%9C%BC%E9%95%9C%E6%9C%89%E8%BD%BB%E5%BE%AE%E8%87%AA%E7%84%B6%E8%B7%9F%E9%9A%8F%E5%8A%A8%E4%BD%9C%E3%80%82%0A%0A%E5%8F%AA%E6%9C%89%E8%A7%92%E8%89%B2%E4%BB%8E%E5%A4%B4%E5%83%8F%E4%B8%AD%E5%87%BA%E6%9D%A5%E3%80%82%0A%0A%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%E6%9C%AC%E8%BA%AB%E4%BB%8D%E4%BF%9D%E7%95%99%E5%9C%A8%E5%8E%9F%E4%BD%8D%EF%BC%8C%E4%B8%8D%E5%8F%98%E5%BD%A2%E3%80%81%E4%B8%8D%E6%B6%88%E5%A4%B1%E3%80%82%0A%0A%E9%A1%B5%E9%9D%A2%E6%9C%AC%E8%BA%AB%E4%B8%8D%E8%83%BD%E5%8F%91%E7%94%9F%E4%BB%BB%E4%BD%95%E7%BB%93%E6%9E%84%E5%8F%98%E5%8C%96%E3%80%82%0A%0A%E6%95%B4%E4%B8%AA%E8%BF%87%E7%A8%8B%E4%B8%AD%EF%BC%8CX+%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E5%A7%8B%E7%BB%88%E4%BF%9D%E6%8C%81%E6%AD%A3%E9%9D%A2%E3%80%81%E6%B0%B4%E5%B9%B3%E3%80%81%E5%85%A8%E5%B1%8F%E5%9B%BA%E5%AE%9A%EF%BC%8C%E4%B8%8D%E5%85%81%E8%AE%B8%E5%90%91%E5%B7%A6%E6%88%96%E5%90%91%E5%8F%B3%E5%80%BE%E6%96%9C%EF%BC%8C%E4%B8%8D%E4%BA%A7%E7%94%9F%E9%80%8F%E8%A7%86%E5%8F%98%E5%8C%96%E3%80%82%0A%0A%E3%80%904.0%EF%BD%9E7.6+%E7%A7%92%E3%80%91%0A%0A%E6%9D%8E%E9%9F%AD%E4%BA%8C%E8%90%BD%E5%9C%B0%E5%90%8E%E5%B7%A6%E5%8F%B3%E7%9C%8B%E7%9C%8B%EF%BC%8C%E5%8F%91%E7%8E%B0%E9%A1%B5%E9%9D%A2%E4%B8%8A%E6%9C%89%E5%BE%88%E5%A4%9A%E6%96%87%E5%AD%97%EF%BC%8C%E7%AB%8B%E5%88%BB%E9%9C%B2%E5%87%BA%E2%80%9C%E5%BC%80%E5%A7%8B%E6%95%B4%E7%90%86%E4%B8%80%E4%B8%8B%E2%80%9D%E7%9A%84%E8%BD%BB%E6%9D%BE%E8%A1%A8%E6%83%85%E3%80%82%0A%0A%E4%BB%96%E5%BC%80%E5%A7%8B%E6%8A%8A%E9%A1%B5%E9%9D%A2%E4%B8%AD%E7%9A%84%E6%96%87%E5%AD%97%E4%B8%80%E6%AE%B5%E4%B8%80%E6%AE%B5%E6%92%95%E4%B8%8B%E6%9D%A5%E3%80%82%0A%0A%E5%8F%AF%E6%93%8D%E4%BD%9C%E5%AF%B9%E8%B1%A1%E4%B8%BA%E9%A1%B5%E9%9D%A2%E5%86%85%E6%89%80%E6%9C%89+%E5%8F%AF%E8%AF%BB%E6%96%87%E5%AD%97+%2F+%E5%AD%97%E6%AF%8D+%2F+%E6%95%B0%E5%AD%97%EF%BC%8C%E4%BE%8B%E5%A6%82%EF%BC%9A%0A%0A%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E5%90%8D%E7%A7%B0%0A%0A%E7%94%A8%E6%88%B7ID%0A%E7%AE%80%E4%BB%8B%E6%96%87%E5%AD%97%0A%E5%8A%A0%E5%85%A5%E6%97%B6%E9%97%B4%0A%E5%85%B3%E6%B3%A8%E6%95%B0%0A%E7%B2%89%E4%B8%9D%E6%95%B0%0A%E6%8C%89%E9%92%AE%E9%87%8C%E7%9A%84%E6%96%87%E5%AD%97%0A%E5%B8%96%E5%AD%90%E5%86%85%E5%AE%B9%E6%96%87%E5%AD%97%0A%E5%85%B6%E4%BB%96+readable+text+%2F+letters+%2F+numbers%0A%E5%8F%AA%E6%92%95+3+%E6%AC%A1%EF%BC%8C%E5%8A%A8%E4%BD%9C%E6%98%8E%E7%A1%AE%E3%80%81%E8%8A%82%E5%A5%8F%E5%88%A9%E8%90%BD%EF%BC%9A%0A%0A%E7%AC%AC+1+%E6%AC%A1%0A%0A%E4%BB%96%E8%B5%B0%E5%88%B0%E9%A1%B5%E9%9D%A2%E5%90%8D%E5%AD%97%E5%8C%BA%E5%9F%9F%E9%99%84%E8%BF%91%EF%BC%8C%E7%94%A8%E4%B8%A4%E6%A0%B9%E6%89%8B%E6%8C%87%E6%8D%8F%E4%BD%8F%E4%B8%80%E6%95%B4%E6%AE%B5%E6%96%87%E5%AD%97%EF%BC%8C%E5%83%8F%E6%92%95%E8%B4%B4%E7%BA%B8%E4%B8%80%E6%A0%B7%E6%B8%85%E6%A5%9A%E5%9C%B0%E6%8A%8A%E6%96%87%E5%AD%97%E4%BB%8E%E9%A1%B5%E9%9D%A2%E8%A1%A8%E9%9D%A2%E6%92%95%E4%B8%8B%E6%9D%A5%E3%80%82%0A%0A%E6%92%95%E4%B8%8B%E6%9D%A5%E7%9A%84%E6%96%87%E5%AD%97%E5%9C%A8%E4%BB%96%E6%89%8B%E9%87%8C%E7%AB%8B%E5%88%BB%E5%8F%98%E6%88%90%E4%B8%80%E5%BC%A0%E5%B0%8F%E5%B0%8F%E7%9A%84%E4%BE%BF%E7%AD%BE%E5%8D%A1%E7%89%87%E3%80%82%0A%0A%E4%BB%96%E7%94%A8%E4%B8%A4%E6%A0%B9%E6%89%8B%E6%8C%87%E5%A4%B9%E4%BD%8F%E5%8D%A1%E7%89%87%EF%BC%8C%E5%83%8F%E5%BC%B9%E6%89%91%E5%85%8B%E7%89%8C%E4%B8%80%E6%A0%B7%EF%BC%8C%E6%8A%8A%E5%8D%A1%E7%89%87%E6%9C%9D%E9%95%9C%E5%A4%B4%E6%96%B9%E5%90%91%E5%88%A9%E8%90%BD%E5%9C%B0%E5%BC%B9%E5%87%BA%E5%8E%BB%E3%80%82%0A%0A%E5%8D%A1%E7%89%87%E4%BB%8E%E5%89%8D%E6%99%AF%E6%8E%A0%E8%BF%87%E5%B9%B6%E9%A3%9E%E5%87%BA%E7%94%BB%E9%9D%A2%E3%80%82%0A%0A%E5%AF%B9%E5%BA%94%E5%8E%9F%E6%96%87%E5%AD%97%E4%BD%8D%E7%BD%AE%E7%AB%8B%E5%88%BB%E5%8F%98%E6%88%90%E7%99%BD%E8%89%B2%E7%A9%BA%E7%99%BD%E3%80%82%0A%0A%E7%AC%AC+2+%E6%AC%A1%0A%0A%E4%BB%96%E6%92%95%E4%B8%8B%E4%B8%80%E6%AE%B5%E7%AE%80%E4%BB%8B%E6%96%87%E5%AD%97%E3%80%82%0A%0A%E8%BF%99%E6%AC%A1%E5%8A%A8%E4%BD%9C%E6%9B%B4%E7%86%9F%E7%BB%83%EF%BC%8C%E8%BE%B9%E8%B5%B0%E8%BE%B9%E8%AE%A9%E6%92%95%E4%B8%8B%E6%9D%A5%E7%9A%84%E6%96%87%E5%AD%97%E5%8F%98%E6%88%90%E4%BE%BF%E7%AD%BE%E5%8D%A1%E7%89%87%E3%80%82%0A%0A%E7%84%B6%E5%90%8E%E5%B9%B2%E8%84%86%E5%9C%B0%E6%9C%9D%E9%95%9C%E5%A4%B4%E5%8F%A6%E4%B8%80%E4%BE%A7%E5%BC%B9%E5%87%BA%E5%8E%BB%E3%80%82%0A%0A%E5%8D%A1%E7%89%87%E4%BB%8E%E7%94%BB%E9%9D%A2%E5%89%8D%E6%99%AF%E9%A3%9E%E8%BF%87%E3%80%82%0A%0A%E5%AF%B9%E5%BA%94%E4%BD%8D%E7%BD%AE%E7%9A%84%E6%96%87%E5%AD%97%E5%90%8C%E6%AD%A5%E6%B6%88%E5%A4%B1%EF%BC%8C%E5%8F%AA%E7%95%99%E4%B8%8B%E7%A9%BA%E7%99%BD%E3%80%82%0A%0A%E7%AC%AC+3+%E6%AC%A1%0A%0A%E4%BB%96%E6%92%95%E4%B8%8B%E5%B8%96%E5%AD%90%E5%8C%BA%E5%9F%9F%E8%BE%83%E5%A4%A7%E7%9A%84%E4%B8%80%E5%9D%97%E6%96%87%E5%AD%97%E3%80%82%0A%0A%E8%BF%99%E5%9D%97%E6%96%87%E5%AD%97%E7%A8%8D%E5%BE%AE%E5%A4%A7%E4%B8%80%E4%BA%9B%EF%BC%8C%E4%BC%9A%E5%8F%98%E6%88%90%E7%A8%8D%E5%A4%A7%E4%B8%80%E7%82%B9%E7%9A%84%E4%BE%BF%E7%AD%BE%E5%8D%A1%E7%89%87%E3%80%82%0A%0A%E4%BB%96%E5%85%88%E5%81%9A%E4%B8%80%E4%B8%AA%E2%80%9C%E5%87%86%E5%A4%87%E5%BC%B9%E5%87%BA%E5%8E%BB%E2%80%9D%E7%9A%84%E5%B0%8F%E5%8A%A8%E4%BD%9C%EF%BC%8C%E5%86%8D%E7%AA%81%E7%84%B6%E6%9C%9D%E9%95%9C%E5%A4%B4%E6%96%B9%E5%90%91%E5%BC%B9%E8%BF%87%E6%9D%A5%E3%80%82%0A%0A%E5%8D%A1%E7%89%87%E5%BF%AB%E9%80%9F%E6%9C%9D%E9%95%9C%E5%A4%B4%E6%94%BE%E5%A4%A7%EF%BC%8C%E7%84%B6%E5%90%8E%E9%A3%9E%E5%87%BA%E7%94%BB%E9%9D%A2%E3%80%82%0A%0A%E5%AF%B9%E5%BA%94%E5%8E%9F%E6%96%87%E5%AD%97%E5%8C%BA%E5%9F%9F%E5%BD%BB%E5%BA%95%E5%8F%98%E6%88%90%E7%99%BD%E8%89%B2%E7%A9%BA%E7%99%BD%E3%80%82%0A%0A%E7%AC%AC+3+%E6%AC%A1%E5%BC%B9%E5%AE%8C%E4%B9%8B%E5%90%8E%EF%BC%8C%E4%BB%96%E6%BB%A1%E6%84%8F%E5%9C%B0%E8%BD%BB%E8%BD%BB%E6%8B%8D%E4%B8%80%E4%B8%8B%E6%89%8B%E3%80%82%0A%0A%E9%87%8D%E8%A6%81%E8%A6%81%E6%B1%82%0A%0A%E6%96%87%E5%AD%97%E5%BF%85%E9%A1%BB%E5%83%8F%E7%BA%B8%E8%B4%B4%E4%B8%80%E6%A0%B7%E8%A2%AB%E6%8E%80%E8%B5%B7%E3%80%81%E6%92%95%E4%B8%8B%0A%E4%B8%8D%E8%83%BD%E7%9B%B4%E6%8E%A5%E6%B6%88%E5%A4%B1%0A%E4%BE%BF%E7%AD%BE%E5%8D%A1%E7%89%87%E5%BF%85%E9%A1%BB%E7%94%B1%E6%92%95%E4%B8%8B%E6%9D%A5%E7%9A%84%E6%96%87%E5%AD%97%E5%8F%98%E6%88%90%0A%E6%AF%8F%E5%BC%B9%E8%B5%B0%E4%B8%80%E5%BC%A0%E4%BE%BF%E7%AD%BE%E5%8D%A1%E7%89%87%EF%BC%8C%E5%AF%B9%E5%BA%94%E5%8E%9F%E6%96%87%E5%AD%97%E4%BD%8D%E7%BD%AE%E5%BF%85%E9%A1%BB%E7%9C%9F%E5%AE%9E%E7%95%99%E7%99%BD%0A%E4%BE%BF%E7%AD%BE%E5%8D%A1%E7%89%87%E4%B8%8D%E8%A6%81%E5%A4%A7%E5%88%B0%E9%81%AE%E6%8C%A1%E5%85%A8%E7%94%BB%E9%9D%A2%0A%E5%8F%AA%E5%85%81%E8%AE%B8%E5%8E%BB%E9%99%A4%E6%96%87%E5%AD%97%0A%E4%BB%A5%E4%B8%8B%E5%85%83%E7%B4%A0%E5%BF%85%E9%A1%BB%E4%BF%9D%E7%95%99%EF%BC%9A%0A%0A%E9%A1%B6%E9%83%A8%E6%A8%AA%E5%B9%85%E6%8F%92%E7%94%BB%0A%0A%E5%A4%B4%E5%83%8F%E5%9C%86%E6%A1%86%0A%E5%9B%BE%E7%89%87%E5%8C%BA%E5%9F%9F%0A%E6%89%80%E6%9C%89%E5%9B%BE%E5%BD%A2%E5%9B%BE%E6%A0%87%0A%E6%8C%89%E9%92%AE%E5%A4%96%E6%A1%86%0A%E5%88%86%E5%89%B2%E7%BA%BF%0A%E7%BC%A9%E7%95%A5%E5%9B%BE%0A%E5%85%B6%E4%BB%96%E9%9D%9E%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E5%85%83%E7%B4%A0%0A%E3%80%907.6%EF%BD%9E10.4+%E7%A7%92%E3%80%91%0A%E4%BB%96%E7%9C%8B%E4%BA%86%E4%B8%80%E5%9C%88%E9%A1%B5%E9%9D%A2%EF%BC%8C%E5%8F%91%E7%8E%B0%E8%BF%98%E6%9C%89%E8%AE%B8%E5%A4%9A%E6%AE%8B%E4%BD%99%E6%96%87%E5%AD%97%E3%80%82%0A%0A%E8%84%B8%E4%B8%8A%E7%9A%84%E8%BD%BB%E6%9D%BE%E8%A1%A8%E6%83%85%E7%A8%8D%E5%BE%AE%E6%94%B6%E4%BD%8F%EF%BC%8C%E9%9C%B2%E5%87%BA%E4%B8%80%E7%82%B9%E2%80%9C%E5%89%A9%E4%B8%8B%E7%9A%84%E8%BF%98%E6%98%AF%E6%9C%89%E7%82%B9%E5%A4%9A%E2%80%9D%E7%9A%84%E8%A1%A8%E6%83%85%E3%80%82%0A%0A%E4%BB%96%E4%BB%8E%E8%BA%AB%E5%90%8E%E6%8B%BF%E5%87%BA%E4%B8%80%E4%B8%AA+%E7%AE%80%E5%8D%95%E7%9A%84%E6%BB%9A%E7%AD%92+%2F+%E5%88%AE%E6%9D%BF+%2F+%E7%99%BD%E6%9D%BF%E6%93%A6%E3%80%82%0A%0A%E6%8E%A5%E7%9D%80%E8%BF%9B%E8%A1%8C+3+%E6%AC%A1%E8%BD%BB%E5%BF%AB%E6%B8%85%E5%B1%8F%E5%8A%A8%E4%BD%9C%EF%BC%9A%0A%0A%E7%AC%AC+1+%E4%B8%8B%0A%0A%E4%BB%8E%E9%A1%B5%E9%9D%A2%E4%B8%8A%E6%96%B9%E6%A8%AA%E5%90%91%E4%B8%80%E5%88%AE%E3%80%82%0A%0A%E4%B8%80%E6%95%B4%E6%8E%92&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=prompt-gpt-astra) [![AhaPrompt](https://img.shields.io/badge/▶_Watch_HD_Video_on_AhaPrompt-111827?style=for-the-badge)](https://ahaprompt.app/prompt/li-jiu-er-cleans-x-profile?utm_source=github&utm_medium=awesome-ai-prompts)
+
+## Preview
+
+<a href="https://ahaprompt.app/prompt/li-jiu-er-cleans-x-profile?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1788918140668-y76d6z.jpg" width="520" alt="Li Jiu Er Cleans X Profile" /></a>
+
+> 🎬 Video preview (0:15). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/li-jiu-er-cleans-x-profile?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+
+## Prompt
+
+```text
+【参考图定义】
+Image1＝李韭二卡通角色｜唯一角色参考
+
+Image1 是整段视频中唯一且最高优先级的人物身份、脸部、发型、服装与画风参考。
+
+全程严格保持 Image1 中李韭二的：
+
+可辨识脸部特征
+五官比例
+短发
+黑框眼镜
+深色短袖上衣
+深色长裤
+黑色鞋子
+扁平简洁的卡通插画质感
+理性、轻松、带一点幽默感的气质
+
+禁止：
+
+真人化
+3D化
+别人化
+改发型
+改服装
+改画风
+Image2＝X个人主页截图｜唯一背景与布局参考
+
+Image2 是整段视频唯一的背景、UI、版式与构图参考。
+
+严格保持 Image2 中的：
+
+顶部横幅图片
+头像圆框的位置
+白色 UI 背景
+所有按钮
+图标
+页面结构
+留白
+颜色
+比例
+
+整段视频里，相机完全固定。
+
+X 个人主页从第一帧到最后一帧始终保持正面、水平、全屏固定，页面四边始终与视频画框平行。
+
+禁止对整个页面做任何：
+
+缩放
+平移
+旋转
+倾斜
+透视变化
+重构
+
+禁止整个主页向左或向右倾斜。
+ 禁止页面缩小后露出新的外部灰色背景。
+除指定表演外，UI 和背景不得改变。
+
+【整体要求】
+
+生成一段 15 秒、9:16 竖屏、固定机位、2D卡通动画感 的短视频。
+
+整段视频中：
+
+背景始终是 Image2 的 X 主页截图
+
+动起来的只有角色与被操作的文字
+角色一开始位于头像圆框内
+角色形象必须替换为 Image1 的李韭二卡通形象
+头像圆框位置和页面本身始终不变
+整体节奏轻快、清晰、带一点喜剧感
+无对白
+无旁白
+无对话气泡
+无额外字幕
+不新增无关人物
+不新增无关 logo
+不新增无关文字
+【时间轴动作设计】
+【0.0～2.3 秒】
+整个 X 页面保持完全固定。
+
+只有头像圆框内部开始动起来。
+
+圆框里的李韭二先轻微眨眼，表情自然平静。
+
+然后微微转眼看看四周页面，抬手轻轻推一下眼镜。
+
+接着低头看一眼页面上的文字内容，像是在观察这个主页，最后再看向镜头，嘴角露出一点“我有主意了”的淡淡笑意。
+
+动作自然、克制、利落。
+
+不要夸张变形。
+
+不要大幅摆动。
+
+【2.3～4.0 秒】
+
+李韭二双手扶住头像圆框边缘，把头像圆框当作一个小入口，从里面自然地钻出来。
+
+动作顺序清楚表现为：
+
+双手扶住圆框
+
+上半身先探出来
+一只脚先跨出来
+另一只脚再跟出来
+他自然地从头像中出来
+最后来到 X 页面下方的白色留白区域上
+落地时角色动作要自然轻巧，手臂、身体和眼镜有轻微自然跟随动作。
+
+只有角色从头像中出来。
+
+头像圆框本身仍保留在原位，不变形、不消失。
+
+页面本身不能发生任何结构变化。
+
+整个过程中，X 个人主页始终保持正面、水平、全屏固定，不允许向左或向右倾斜，不产生透视变化。
+
+【4.0～7.6 秒】
+
+李韭二落地后左右看看，发现页面上有很多文字，立刻露出“开始整理一下”的轻松表情。
+
+他开始把页面中的文字一段一段撕下来。
+
+可操作对象为页面内所有 可读文字 / 字母 / 数字，例如：
+
+个人主页名称
+
+用户ID
+简介文字
+加入时间
+关注数
+粉丝数
+按钮里的文字
+帖子内容文字
+其他 readable text / letters / numbers
+只撕 3 次，动作明确、节奏利落：
+
+第 1 次
+
+他走到页面名字区域附近，用两根手指捏住一整段文字，像撕贴纸一样清楚地把文字从页面表面撕下来。
+
+撕下来的文字在他手里立刻变成一张小小的便签卡片。
+
+他用两根手指夹住卡片，像弹扑克牌一样，把卡片朝镜头方向利落地弹出去。
+
+卡片从前景掠过并飞出画面。
+
+对应原文字位置立刻变成白色空白。
+
+第 2 次
+
+他撕下一段简介文字。
+
+这次动作更熟练，边走边让撕下来的文字变成便签卡片。
+
+然后干脆地朝镜头另一侧弹出去。
+
+卡片从画面前景飞过。
+
+对应位置的文字同步消失，只留下空白。
+
+第 3 次
+
+他撕下帖子区域较大的一块文字。
+
+这块文字稍微大一些，会变成稍大一点的便签卡片。
+
+他先做一个“准备弹出去”的小动作，再突然朝镜头方向弹过来。
+
+卡片快速朝镜头放大，然后飞出画面。
+
+对应原文字区域彻底变成白色空白。
+
+第 3 次弹完之后，他满意地轻轻拍一下手。
+
+重要要求
+
+文字必须像纸贴一样被掀起、撕下
+不能直接消失
+便签卡片必须由撕下来的文字变成
+每弹走一张便签卡片，对应原文字位置必须真实留白
+便签卡片不要大到遮挡全画面
+只允许去除文字
+以下元素必须保留：
+
+顶部横幅插画
+
+头像圆框
+图片区域
+所有图形图标
+按钮外框
+分割线
+缩略图
+其他非文字视觉元素
+【7.6～10.4 秒】
+他看了一圈页面，发现还有许多残余文字。
+
+脸上的轻松表情稍微收住，露出一点“剩下的还是有点多”的表情。
+
+他从身后拿出一个 简单的滚筒 / 刮板 / 白板擦。
+
+接着进行 3 次轻快清屏动作：
+
+第 1 下
+
+从页面上方横向一刮。
+
+一整排残余文字像薄薄的纸片一样被带走。
+
+第 2 下
+
+从页面中部向下斜刮。
+
+剩余文字继续被聚拢，往页面一侧堆积。
+
+第 3 下
+
+朝页面右下方做一次干脆的收尾清理。
+
+最后一堆残余文字整体被清出画面。
+
+清理完成后，他轻轻收一下工具，像是满意地收尾。
+
+重要要求
+
+只有被滚筒 / 刮板 / 白板擦碰到的文字才会消失
+文字必须随着工具动作被聚拢、被清走
+不能突然无缘无故消失
+工具只能在便签卡片动作结束后才出现
+工具只有一个，不能增殖
+清理完之后，页面中的旧文字必须全部清空。
+
+页面上只剩：
+
+背景图片
+
+UI 图形图标
+按钮轮廓
+图片元素
+大面积干净白色留白
+清理过程中，整个 X 页面本身绝对不移动、不倾斜、不旋转。
+
+【10.4～13.7 秒】
+
+他把工具轻轻放到一边，低头从身上拿出一支 粗黑色马克笔。
+
+他“啪”地打开笔帽，转身面对清空后的大面积白色留白区域。
+
+然后 由李韭二这个动画人物自己亲手写字。
+
+他用粗黑色手写马克笔，在页面中央到下方的大面积空白区域里，分两行写下：
+
+这里归李韭二了！
+
+欢迎来聊 AI
+
+这两句文字必须清楚、准确、完整显示。
+
+不得错字。
+
+不得漏字。
+
+不得乱码。
+
+不得替换成别的句子。
+
+不得增加任何其他新文字。
+
+文字样式要求：
+
+黑色
+
+粗马克笔手写感
+一笔一笔自然写出
+足够大
+清晰易读
+占据画面明显位置
+书写过程必须能清楚看见笔尖推进，字是被一笔一笔写出来的，不是瞬间出现的。
+
+写字的人必须是李韭二本人。
+ 写字的手必须是角色自己的手。
+ 禁止任何画外手、悬空手、真实手。
+
+【13.7～15.0 秒】
+写完后，他把马克笔盖重新盖上。
+先后退一小步，满意地看一眼自己的“杰作”。
+
+然后他一只手自然拿着马克笔，微微侧身。
+
+接着转头看向镜头，轻轻推一下眼镜，露出一个淡淡的、轻松的、带一点掌控感的微笑。
+
+不是夸张大笑，而是自然、轻松、写完之后很满意的表情。
+
+最后约 0.7 秒静止定格。
+
+定格画面中必须同时清楚看到：
+
+页面上的两行大字：
+ 这里归李韭二了！
+ 欢迎来聊 AI
+
+看向镜头、轻推眼镜、淡淡微笑的李韭二
+
+被清空文字后的 X 页面背景
+
+【强制约束】
+只使用 Image1 和 Image2 两张参考图
+Image1 是唯一角色参考
+Image2 是唯一背景 / UI / 布局参考
+摄影机全程完全固定
+X 个人主页从第一帧到最后一帧始终保持正面、水平、全屏固定
+页面四边始终与视频画框平行
+禁止整个主页向左或向右倾斜
+禁止页面缩小后露出新的外部灰色背景
+不改变原截图构图、顶部横幅、UI位置
+不提前删除文字
+前半段必须是“撕文字 → 变便签卡片 → 朝镜头弹出”
+中段必须用滚筒 / 刮板 / 白板擦清理剩余文字
+工具必须在便签卡片动作结束后才出现
+清扫完成后再拿出马克笔
+旧文字最后必须全部消失
+只删除文字，不删除图片、图标、按钮、边框、线条等非文字元素
+最终页面上只保留新写的两行文字：
+ 这里归李韭二了！
+ 欢迎来聊 AI
+保持 Image1 角色的脸、眼镜、发型、服装、画风和插画质感
+不得真人化
+不得3D化
+不得变成别人
+不得增加多余人物
+不得增加多余手臂、手指或腿
+不得让工具或马克笔重复生成
+不得出现画外手帮忙写字
+必须是动画人物自己写字
+不得生成新的 logo 或无关文字
+禁止乱码
+无对白
+无旁白
+无对话气泡
+```
+
+## Metadata
+
+- **Model:** [GPT-6 Astra](../../../models/gpt-astra.md) (OpenAI)
+- **Media Type:** `video`
+- **Categories:** `Animation`, `Cartoon`, `Digital Art`
+- **Full Page:** [AhaPrompt](https://ahaprompt.app/prompt/li-jiu-er-cleans-x-profile?utm_source=github&utm_medium=awesome-ai-prompts)
+- **Original Source:** https://x.com/Chengzilhy/status/2096842636074312057

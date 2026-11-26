@@ -1,0 +1,383 @@
+{
+  "generatedAt": "2026-11-26T16:34:46.003Z",
+  "total": 25,
+  "models": [
+    {
+      "slug": "seedance-2-5",
+      "name": "Seedance 2.5",
+      "description": "Seedance 2.5 is a next-gen AI video model that generates continuous, synchronized 30-second 4K clips from a single prompt.",
+      "providerSlug": "bytedance",
+      "providerName": "ByteDance",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 1004,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=seedance-2.5&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedance-2-5",
+      "ahapromptUrl": "https://ahaprompt.app/models/seedance-2-5?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/seedance-2-5.md"
+    },
+    {
+      "slug": "gpt-image-2-5",
+      "name": "GPT Image 2.5",
+      "description": "OpenAI's GPT Image 2.5 — up to 50% faster than Images 2, with pinpoint local edits that leave the rest of the frame untouched and reference subjects that stay recognizable across repeated rounds.",
+      "providerSlug": "openai",
+      "providerName": "OpenAI",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 638,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2-5-flare&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2-5",
+      "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2-5?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/gpt-image-2-5.md"
+    },
+    {
+      "slug": "minimax-h3",
+      "name": "MiniMax H3",
+      "description": "MiniMax H3 is a powerful multimodal video generation model that creates up to 15-second 2K videos with native stereo sound from text, image, video, and audio inputs.",
+      "providerSlug": "minimax",
+      "providerName": "MiniMax",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 325,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=minimax-h3&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-minimax-h3",
+      "ahapromptUrl": "https://ahaprompt.app/models/minimax-h3?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/minimax-h3.md"
+    },
+    {
+      "slug": "gpt-image-2",
+      "name": "GPT Image 2",
+      "description": "OpenAI's top-ranked image model — it plans the layout, reasons, and self-checks before it draws, nailing complex multi-part instructions.",
+      "providerSlug": "openai",
+      "providerName": "OpenAI",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 301,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2",
+      "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/gpt-image-2.md"
+    },
+    {
+      "slug": "seedance",
+      "name": "Seedance 2.0",
+      "description": "ByteDance's #1-ranked video model — multi-shot direction with native lip-sync and spatial audio.",
+      "providerSlug": "bytedance",
+      "providerName": "ByteDance",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 207,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=seedance-2.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedance",
+      "ahapromptUrl": "https://ahaprompt.app/models/seedance?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/seedance.md"
+    },
+    {
+      "slug": "nano-banana",
+      "name": "Nano Banana",
+      "description": "Google's fast, free conversational image generation and editing model.",
+      "providerSlug": "google",
+      "providerName": "Google",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 167,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-2&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana",
+      "ahapromptUrl": "https://ahaprompt.app/models/nano-banana?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/nano-banana.md"
+    },
+    {
+      "slug": "wan-3-0",
+      "name": "Wan 3.0",
+      "description": "Alibaba's Wan 3.0 — up to 30-second clips from multimodal inputs, turning even documents into video.",
+      "providerSlug": "alibaba",
+      "providerName": "Alibaba",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 110,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=wan-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-wan-3-0",
+      "ahapromptUrl": "https://ahaprompt.app/models/wan-3-0?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/wan-3-0.md"
+    },
+    {
+      "slug": "nano-banana-pro",
+      "name": "Nano Banana Pro",
+      "description": "Google's Gemini image flagship with 4K output, Thinking mode and search grounding for reference-accurate results.",
+      "providerSlug": "google",
+      "providerName": "Google",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 85,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana-pro",
+      "ahapromptUrl": "https://ahaprompt.app/models/nano-banana-pro?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/nano-banana-pro.md"
+    },
+    {
+      "slug": "grok-imagine",
+      "name": "Grok Imagine 2",
+      "description": "xAI's Grok Imagine 2 — instant photorealistic stills that animate into short video clips with native audio, built into Grok.",
+      "providerSlug": "xai",
+      "providerName": "xAI",
+      "mediaTypes": [
+        "video",
+        "image"
+      ],
+      "primaryMediaType": "video",
+      "count": 84,
+      "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-grok-imagine",
+      "ahapromptUrl": "https://ahaprompt.app/models/grok-imagine?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/grok-imagine.md"
+    },
+    {
+      "slug": "nano-banana-2-1",
+      "name": "Nano Banana 2.1",
+      "description": "Google's Nano Banana 2.1 — the latest conversational image generation and editing model, succeeding Nano Banana 2.",
+      "providerSlug": "google",
+      "providerName": "Google",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 80,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-2-1&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana-2-1",
+      "ahapromptUrl": "https://ahaprompt.app/models/nano-banana-2-1?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/nano-banana-2-1.md"
+    },
+    {
+      "slug": "kling-4",
+      "name": "Kling 4.0",
+      "description": "Kuaishou's Kling 4.0 — native 30-second generation with up to 10 keyframe references, rock-steady large-motion camera work, and 4K 10-bit HDR output.",
+      "providerSlug": "kuaishou",
+      "providerName": "Kuaishou",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 68,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-4.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-4",
+      "ahapromptUrl": "https://ahaprompt.app/models/kling-4?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/kling-4.md"
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "description": "Anthropic's Claude Opus 5.5 — the frontier reasoning model that authors motion graphics as code, turning a one-line brief into rendered HTML/Canvas/SVG animation.",
+      "providerSlug": "anthropic",
+      "providerName": "Anthropic",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 63,
+      "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-claude-opus-5-5",
+      "ahapromptUrl": "https://ahaprompt.app/models/claude-opus-5-5?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/claude-opus-5-5.md"
+    },
+    {
+      "slug": "gpt-image-2-6",
+      "name": "GPT Image 2.6",
+      "description": "OpenAI's GPT Image 2.6 — 50% faster than Images 2.5, with looping GIF and SVG vector output, region-marked edits, and a complexity control that separates scene planning from render quality.",
+      "providerSlug": "openai",
+      "providerName": "OpenAI",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 59,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2-6-flare&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2-6",
+      "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2-6?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/gpt-image-2-6.md"
+    },
+    {
+      "slug": "seedream-5",
+      "name": "Seedream 5",
+      "description": "ByteDance's high-fidelity bilingual image model — the best quality-to-cost ratio for high-volume pipelines.",
+      "providerSlug": "bytedance",
+      "providerName": "ByteDance",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 52,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=seedream-5-0-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedream-5",
+      "ahapromptUrl": "https://ahaprompt.app/models/seedream-5?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/seedream-5.md"
+    },
+    {
+      "slug": "gpt-astra",
+      "name": "GPT-6 Astra",
+      "description": "OpenAI's GPT-6 Astra — the frontier reasoning model inside ChatGPT that plans first, then directs image and video generation from a single conversational prompt.",
+      "providerSlug": "openai",
+      "providerName": "OpenAI",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 49,
+      "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-astra",
+      "ahapromptUrl": "https://ahaprompt.app/models/gpt-astra?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/gpt-astra.md"
+    },
+    {
+      "slug": "flux-3",
+      "name": "FLUX 3",
+      "description": "Black Forest Labs' FLUX 3 — one multimodal flow model for razor-sharp images and 20-second video with native audio.",
+      "providerSlug": "black-forest-labs",
+      "providerName": "Black Forest Labs",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "primaryMediaType": "image",
+      "count": 41,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=flux-2-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-flux-3",
+      "ahapromptUrl": "https://ahaprompt.app/models/flux-3?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/flux-3.md"
+    },
+    {
+      "slug": "kling-3",
+      "name": "Kling 3",
+      "description": "Kuaishou's Kling 3 — cinematic multi-shot video in native 4K, with synchronized audio and lip-sync.",
+      "providerSlug": "kuaishou",
+      "providerName": "Kuaishou",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 40,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-3",
+      "ahapromptUrl": "https://ahaprompt.app/models/kling-3?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/kling-3.md"
+    },
+    {
+      "slug": "runway-gen-4",
+      "name": "Runway Gen-4",
+      "description": "Runway's Gen-4: consistent characters and world-building for filmmakers.",
+      "providerSlug": "runway",
+      "providerName": "Runway",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 28,
+      "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-runway-gen-4",
+      "ahapromptUrl": "https://ahaprompt.app/models/runway-gen-4?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/runway-gen-4.md"
+    },
+    {
+      "slug": "seedream-5-5",
+      "name": "Seedream 5.5",
+      "description": "ByteDance's Seedream 5.5 — pixel-level preservation across long edit chains, native RGBA transparent output, and more faithful text, skin, and lighting.",
+      "providerSlug": "bytedance",
+      "providerName": "ByteDance",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 7,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=seedream-5-5&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedream-5-5",
+      "ahapromptUrl": "https://ahaprompt.app/models/seedream-5-5?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/seedream-5-5.md"
+    },
+    {
+      "slug": "veo-3",
+      "name": "Veo 3.1",
+      "description": "Google's cinematic video model with native audio, camera controls and 4K upscaling.",
+      "providerSlug": "google",
+      "providerName": "Google",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 7,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=veo-3.1&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-veo-3",
+      "ahapromptUrl": "https://ahaprompt.app/models/veo-3?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/veo-3.md"
+    },
+    {
+      "slug": "hailuo-02",
+      "name": "Hailuo 02",
+      "description": "MiniMax's Hailuo video model with standout physical realism.",
+      "providerSlug": "minimax",
+      "providerName": "MiniMax",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 3,
+      "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-hailuo-02",
+      "ahapromptUrl": "https://ahaprompt.app/models/hailuo-02?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/hailuo-02.md"
+    },
+    {
+      "slug": "happy-horse",
+      "name": "Happy Horse",
+      "description": "Alibaba's Happy Horse — joint audio-video generation in a single pass, with native lip-sync across seven languages.",
+      "providerSlug": "alibaba",
+      "providerName": "Alibaba",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 2,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=happyhorse-1.1&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-happy-horse",
+      "ahapromptUrl": "https://ahaprompt.app/models/happy-horse?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/happy-horse.md"
+    },
+    {
+      "slug": "kling-2",
+      "name": "Kling 3",
+      "description": "Kuaishou's Kling 3 — high-dynamics, photoreal motion generated fast.",
+      "providerSlug": "kuaishou",
+      "providerName": "Kuaishou",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 1,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-2",
+      "ahapromptUrl": "https://ahaprompt.app/models/kling-2?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/kling-2.md"
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "description": "Midjourney — the artist-favorite model, still unmatched for aesthetics and mood.",
+      "providerSlug": "midjourney",
+      "providerName": "Midjourney",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 1,
+      "molyinTryUrl": "https://molyin.com/try?type=image&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-midjourney",
+      "ahapromptUrl": "https://ahaprompt.app/models/midjourney?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/midjourney.md"
+    },
+    {
+      "slug": "flux",
+      "name": "FLUX",
+      "description": "The FLUX family — razor-sharp prompt adherence and reliable typography, the pragmatic default for most teams.",
+      "providerSlug": "black-forest-labs",
+      "providerName": "Black Forest Labs",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 1,
+      "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-flux",
+      "ahapromptUrl": "https://ahaprompt.app/models/flux?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/flux.md"
+    }
+  ]
+}

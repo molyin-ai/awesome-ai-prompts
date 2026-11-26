@@ -1,0 +1,47 @@
+---
+slug: "lotus-pond-candid-portrait"
+title: "Lotus Pond Candid Portrait"
+media_type: "image"
+model: "gpt-image-2"
+model_name: "GPT Image 2"
+provider: "OpenAI"
+categories: ["cinematic", "nature", "realistic"]
+featured: false
+ahaprompt_url: "https://ahaprompt.app/prompt/lotus-pond-candid-portrait?utm_source=github&utm_medium=awesome-ai-prompts"
+source_url: "https://x.com/DeepBlueX0/status/2095864481427734631"
+created_at: "2026-09-09"
+---
+
+[← Back to Home](../../../README.md) · [More GPT Image 2 Prompts](../../../models/gpt-image-2.md)
+
+# Lotus Pond Candid Portrait
+
+[![Try in Molyin](https://img.shields.io/badge/⚡_Try_This_Prompt_in_Molyin-6D28D9?style=for-the-badge)](https://molyin.com/try?type=image&model=gpt-image-2&prompt=9%3A16%E7%AB%96%E5%B9%85%EF%BC%8C%E7%9C%9F%E5%AE%9E%E7%94%9F%E6%B4%BB%E6%91%84%E5%BD%B1%E6%8A%93%E6%8B%8D%E3%80%82%E4%B8%80%E5%90%8D%E6%88%90%E5%B9%B4%E5%A5%B3%E6%80%A7%E5%9D%90%E5%9C%A8%E7%9B%9B%E5%A4%8F%E8%8D%B7%E5%A1%98%E8%BE%B9%E7%9A%84%E6%97%A7%E6%9C%A8%E6%A0%88%E9%81%93%E4%B8%8A%EF%BC%8C%E8%BA%AB%E4%BD%93%E5%BE%AE%E5%BE%AE%E4%BE%A7%E5%90%91%E9%95%9C%E5%A4%B4%E5%B9%B6%E4%BF%AF%E8%BA%AB%E4%BC%B8%E6%89%8B%E8%A7%A6%E7%A2%B0%E6%B0%B4%E9%9D%A2%EF%BC%8C%E9%BB%91%E8%89%B2%E8%87%AA%E7%84%B6%E9%95%BF%E5%8F%91%E8%A2%AB%E5%A4%8F%E9%A3%8E%E8%BD%BB%E8%BD%BB%E5%90%B9%E4%B9%B1%EF%BC%8C%E7%A5%9E%E6%80%81%E8%87%AA%E7%84%B6%EF%BC%8C%E5%83%8F%E6%91%84%E5%BD%B1%E5%B8%88%E5%9C%A8%E9%9D%9E%E5%B8%B8%E8%BF%91%E7%9A%84%E8%B7%9D%E7%A6%BB%E5%81%B6%E7%84%B6%E6%8D%95%E6%8D%89%E5%88%B0%E7%9A%84%E4%B8%80%E7%9E%AC%E9%97%B4%E3%80%82%E4%BA%BA%E7%89%A9%E7%A9%BF%E7%9D%80%E5%AE%8C%E6%95%B4%E7%9A%84%E7%99%BD%E8%89%B2%E8%BD%BB%E8%96%84%E5%A4%8F%E6%97%A5%E6%9C%8D%E8%A3%85%E4%B8%8E%E7%99%BD%E8%89%B2%E9%95%BF%E7%AD%92%E4%B8%9D%E8%A2%9C%EF%BC%8C%E6%9C%8D%E8%A3%85%E7%9C%9F%E5%AE%9E%E5%AD%98%E5%9C%A8%E4%B8%94%E4%BF%9D%E6%8C%81%E5%AE%8C%E6%95%B4%E3%80%82%0A%0A%E6%91%84%E5%BD%B1%E6%9C%BA%E8%B4%B4%E8%BF%91%E4%BA%BA%E7%89%A9%E5%B9%B6%E5%A4%84%E4%BA%8E%E6%9E%81%E4%BD%8E%E6%9C%BA%E4%BD%8D%EF%BC%8C%E4%BD%BF%E7%94%A824mm%E8%B6%85%E5%B9%BF%E8%A7%92%E8%BF%91%E8%B7%9D%E7%A6%BB%E6%8B%8D%E6%91%84%EF%BC%8C%E4%BA%A7%E7%94%9F%E6%98%8E%E6%98%BE%E4%BD%86%E8%87%AA%E7%84%B6%E7%9A%84%E8%BF%91%E8%B7%9D%E7%A6%BB%E9%80%8F%E8%A7%86%E3%80%82%E5%B7%A8%E5%A4%A7%E7%9A%84%E8%8D%B7%E5%8F%B6%E3%80%81%E8%8D%B7%E8%8A%B1%E8%8A%B1%E7%93%A3%E5%92%8C%E7%B2%97%E5%A3%AE%E8%8D%B7%E6%A2%97%E4%BB%8E%E9%95%9C%E5%A4%B4%E5%89%8D%E6%96%B9%E7%9B%B4%E6%8E%A5%E4%BE%B5%E5%85%A5%E7%94%BB%E9%9D%A2%EF%BC%8C%E5%8D%A0%E6%8D%AE%E7%94%BB%E9%9D%A2%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%B7%9D%E7%A6%BB%E9%95%9C%E5%A4%B4%E6%9E%81%E8%BF%91%E5%B9%B6%E4%B8%A5%E9%87%8D%E5%A4%B1%E7%84%A6%EF%BC%8C%E5%BD%A2%E6%88%90%E5%BC%BA%E7%83%88%E5%89%8D%E6%99%AF%E9%81%AE%E6%8C%A1%EF%BC%9B%E5%B7%A8%E5%A4%A7%E7%B2%89%E8%89%B2%E8%8D%B7%E8%8A%B1%E4%BD%8D%E4%BA%8E%E7%94%BB%E9%9D%A2%E4%B8%AD%E5%A4%AE%E5%81%8F%E4%B8%8A%EF%BC%8C%E8%8A%B1%E7%93%A3%E5%88%9A%E5%A5%BD%E9%81%AE%E6%8C%A1%E4%BA%BA%E7%89%A9%E4%B8%8A%E5%8D%8A%E8%BA%AB%E5%85%B3%E9%94%AE%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%8D%B7%E6%A2%97%E7%BA%B5%E5%90%91%E7%A9%BF%E8%BF%87%E7%94%BB%E9%9D%A2%E4%B8%AD%E5%A4%AE%EF%BC%8C%E5%89%8D%E6%99%AF%E8%8D%B7%E5%8F%B6%E4%BB%8E%E9%A1%B6%E9%83%A8%E8%A6%86%E7%9B%96%E4%B8%8B%E6%9D%A5%EF%BC%8C%E5%A4%9A%E4%B8%AA%E8%87%AA%E7%84%B6%E7%89%A9%E4%BD%93%E5%85%B1%E5%90%8C%E5%BD%A2%E6%88%90%E8%A7%86%E8%A7%89%E6%A1%86%E6%99%AF%E4%B8%8E%E5%B1%80%E9%83%A8%E4%BF%A1%E6%81%AF%E7%BC%BA%E5%A4%B1%E3%80%82%0A%0A%E4%BA%BA%E7%89%A9%E8%84%B8%E9%83%A8%E4%BB%8E%E8%8D%B7%E8%8A%B1%E4%B8%8E%E8%8D%B7%E5%8F%B6%E4%B9%8B%E9%97%B4%E9%9C%B2%E5%87%BA%EF%BC%8C%E5%8F%AA%E4%BF%9D%E7%95%99%E6%B8%85%E6%99%B0%E7%9A%84%E7%9C%BC%E7%9D%9B%E3%80%81%E8%84%B8%E9%83%A8%E5%92%8C%E9%83%A8%E5%88%86%E5%A4%B4%E5%8F%91%EF%BC%9B%E8%BA%AB%E4%BD%93%E5%85%B6%E4%BB%96%E5%8C%BA%E5%9F%9F%E8%A2%AB%E5%89%8D%E6%99%AF%E8%8A%B1%E5%8F%B6%E4%B8%8E%E7%8E%AF%E5%A2%83%E8%87%AA%E7%84%B6%E5%88%87%E5%89%B2%EF%BC%8C%E5%BD%A2%E6%88%90%E2%80%9C%E7%9C%8B%E4%BC%BC%E7%BC%BA%E5%A4%B1%E3%80%81%E5%AE%9E%E9%99%85%E8%A2%AB%E9%81%AE%E6%8C%A1%E2%80%9D%E7%9A%84%E8%A7%86%E8%A7%89%E6%AC%BA%E9%AA%97%E6%84%9F%E3%80%82%E4%BA%BA%E7%89%A9%E8%85%BF%E9%83%A8%E4%BD%8D%E4%BA%8E%E7%94%BB%E9%9D%A2%E5%8F%B3%E4%BE%A7%EF%BC%8C%E7%99%BD%E8%89%B2%E9%95%BF%E7%AD%92%E4%B8%9D%E8%A2%9C%E6%B8%85%E6%99%B0%E5%8F%AF%E8%A7%81%EF%BC%8C%E4%B8%8E%E5%89%8D%E6%99%AF%E8%8D%B7%E8%8A%B1%E3%80%81%E8%8D%B7%E5%8F%B6%E5%BD%A2%E6%88%90%E5%BC%BA%E7%83%88%E5%B0%BA%E5%BA%A6%E5%AF%B9%E6%AF%94%E3%80%82%E9%81%BF%E5%85%8D%E5%88%BB%E6%84%8F%E6%91%86%E6%8B%8D%EF%BC%8C%E5%8A%A8%E4%BD%9C%E8%87%AA%E7%84%B6%EF%BC%8C%E8%BA%AB%E4%BD%93%E5%A7%BF%E6%80%81%E7%AC%A6%E5%90%88%E7%9C%9F%E5%AE%9E%E5%9D%90%E5%A7%BF%E3%80%82%0A%0A%E8%83%8C%E6%99%AF%E4%B8%BA%E7%9C%9F%E5%AE%9E%E5%A4%8F%E6%97%A5%E4%B9%A1%E6%9D%91%E8%8D%B7%E5%A1%98%EF%BC%8C%E5%A4%A7%E7%89%87%E7%BB%BF%E8%89%B2%E8%8D%B7%E5%8F%B6%E3%80%81%E7%9B%9B%E5%BC%80%E7%9A%84%E7%B2%89%E8%89%B2%E8%8D%B7%E8%8A%B1%E3%80%81%E6%B5%85%E6%B0%B4%E5%8F%8D%E5%85%89%E3%80%81%E6%97%A7%E6%9C%A8%E6%A0%88%E9%81%93%E3%80%81%E8%BF%9C%E5%A4%84%E4%BD%8E%E7%9F%AE%E6%97%A7%E6%B0%91%E5%B1%85%E5%92%8C%E6%A0%91%E6%9C%A8%EF%BC%9B%E9%98%B3%E5%85%89%E5%BC%BA%E7%83%88%E4%BD%86%E8%87%AA%E7%84%B6%EF%BC%8C%E7%9B%9B%E5%A4%8F%E6%AD%A3%E5%8D%88%E7%A1%AC%E5%85%89%EF%BC%8C%E8%8D%B7%E5%8F%B6%E4%BA%A7%E7%94%9F%E7%BB%86%E7%A2%8E%E9%98%B4%E5%BD%B1%EF%BC%8C%E6%B0%B4%E9%9D%A2%E5%87%BA%E7%8E%B0%E9%97%AA%E7%83%81%E9%AB%98%E5%85%89%EF%BC%8C%E4%BA%BA%E7%89%A9%E5%A4%84%E4%BA%8E%E6%98%8E%E6%9A%97%E4%BA%A4%E7%95%8C%E5%A4%84%EF%BC%8C%E5%B1%80%E9%83%A8%E9%80%86%E5%85%89%EF%BC%8C%E7%9C%9F%E5%AE%9E%E9%95%9C%E5%A4%B4%E7%9C%A9%E5%85%89%E3%80%82%0A%0A%E6%B5%85%E6%99%AF%E6%B7%B1%EF%BC%8C%E5%89%8D%E6%99%AF%E8%8D%B7%E8%8A%B1%E8%8D%B7%E5%8F%B6%E6%9E%81%E5%BA%A6%E8%99%9A%E5%8C%96%EF%BC%8C%E4%B8%AD%E6%99%AF%E4%BA%BA%E7%89%A9%E7%9B%B8%E5%AF%B9%E6%B8%85%E6%99%B0%EF%BC%8C%E8%BF%9C%E6%99%AF%E8%87%AA%E7%84%B6%E6%9F%94%E5%92%8C%E8%99%9A%E5%8C%96%EF%BC%9B%E7%9C%9F%E5%AE%9E%E6%89%8B%E6%9C%BA%E6%88%96%E4%BE%BF%E6%90%BA%E5%BC%8F%E7%9B%B8%E6%9C%BA%E6%8A%93%E6%8B%8D%E8%B4%A8%E6%84%9F%EF%BC%8C%E8%87%AA%E7%84%B6%E8%82%A4%E8%B4%A8%EF%BC%8C%E7%9C%9F%E5%AE%9E%E6%AF%9B%E5%8F%91%EF%BC%8C%E8%BD%BB%E5%BE%AE%E6%95%B0%E7%A0%81%E5%99%AA%E7%82%B9%EF%BC%8C%E7%BB%86%E8%85%BB%E9%AB%98%E5%85%89%EF%BC%8C%E8%BD%BB%E5%BE%AE%E8%BF%87%E6%9B%9D%EF%BC%8C%E7%9C%9F%E5%AE%9E%E5%85%89%E5%AD%A6%E7%95%B8%E5%8F%98%EF%BC%8C%E7%A9%BA%E6%B0%94%E6%84%9F%EF%BC%8C%E6%9C%AA%E7%BB%8F%E6%91%86%E6%8B%8D%E7%9A%84%E5%81%B6%E7%84%B6%E7%9E%AC%E9%97%B4%EF%BC%8C%E5%BC%BA%E7%83%88%E7%A9%BA%E9%97%B4%E7%BA%B5%E6%B7%B1%EF%BC%8C%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%89%8D%E6%99%AF%E5%8E%8B%E8%BF%AB%E6%84%9F%EF%BC%8C%E7%8E%B0%E4%BB%A3%E4%B8%9C%E6%96%B9%E5%A4%8F%E6%97%A5%E6%91%84%E5%BD%B1%E7%BE%8E%E5%AD%A6%EF%BC%8C%E5%B9%B2%E5%87%80%E8%87%AA%E7%84%B6%EF%BC%8C%E9%AB%98%E7%BA%A7%E4%BD%86%E4%B8%8D%E5%95%86%E4%B8%9A%E5%8C%96%E3%80%82%0A%0A%E5%B7%A6%E4%B8%8B%E8%A7%92%E7%AD%BE%E5%90%8D%E2%80%9C%E2%97%8F+DeepBlue%E2%80%9D%EF%BC%8C%E2%97%8F%E4%B8%BA%E7%BA%AF+%230B3D91+%E6%B7%B1%E8%93%9D%E8%89%B2%EF%BC%8CDeepBlue+%E4%B8%BA%E7%99%BD%E8%89%B2%E8%87%AA%E7%84%B6%E6%89%8B%E5%86%99%E4%BD%93%E3%80%82&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=prompt-gpt-image-2) [![AhaPrompt](https://img.shields.io/badge/▶_View_Details_on_AhaPrompt-111827?style=for-the-badge)](https://ahaprompt.app/prompt/lotus-pond-candid-portrait?utm_source=github&utm_medium=awesome-ai-prompts)
+
+## Preview
+
+<a href="https://ahaprompt.app/prompt/lotus-pond-candid-portrait?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1788918064216-mzoj9a.jpg" width="520" alt="Lotus Pond Candid Portrait" /></a>
+
+## Prompt
+
+```text
+9:16竖幅，真实生活摄影抓拍。一名成年女性坐在盛夏荷塘边的旧木栈道上，身体微微侧向镜头并俯身伸手触碰水面，黑色自然长发被夏风轻轻吹乱，神态自然，像摄影师在非常近的距离偶然捕捉到的一瞬间。人物穿着完整的白色轻薄夏日服装与白色长筒丝袜，服装真实存在且保持完整。
+
+摄影机贴近人物并处于极低机位，使用24mm超广角近距离拍摄，产生明显但自然的近距离透视。巨大的荷叶、荷花花瓣和粗壮荷梗从镜头前方直接侵入画面，占据画面大面积区域，距离镜头极近并严重失焦，形成强烈前景遮挡；巨大粉色荷花位于画面中央偏上，花瓣刚好遮挡人物上半身关键区域，荷梗纵向穿过画面中央，前景荷叶从顶部覆盖下来，多个自然物体共同形成视觉框景与局部信息缺失。
+
+人物脸部从荷花与荷叶之间露出，只保留清晰的眼睛、脸部和部分头发；身体其他区域被前景花叶与环境自然切割，形成“看似缺失、实际被遮挡”的视觉欺骗感。人物腿部位于画面右侧，白色长筒丝袜清晰可见，与前景荷花、荷叶形成强烈尺度对比。避免刻意摆拍，动作自然，身体姿态符合真实坐姿。
+
+背景为真实夏日乡村荷塘，大片绿色荷叶、盛开的粉色荷花、浅水反光、旧木栈道、远处低矮旧民居和树木；阳光强烈但自然，盛夏正午硬光，荷叶产生细碎阴影，水面出现闪烁高光，人物处于明暗交界处，局部逆光，真实镜头眩光。
+
+浅景深，前景荷花荷叶极度虚化，中景人物相对清晰，远景自然柔和虚化；真实手机或便携式相机抓拍质感，自然肤质，真实毛发，轻微数码噪点，细腻高光，轻微过曝，真实光学畸变，空气感，未经摆拍的偶然瞬间，强烈空间纵深，大面积前景压迫感，现代东方夏日摄影美学，干净自然，高级但不商业化。
+
+左下角签名“● DeepBlue”，●为纯 #0B3D91 深蓝色，DeepBlue 为白色自然手写体。
+```
+
+## Metadata
+
+- **Model:** [GPT Image 2](../../../models/gpt-image-2.md) (OpenAI)
+- **Media Type:** `image`
+- **Categories:** `Cinematic`, `Nature`, `Realistic`
+- **Full Page:** [AhaPrompt](https://ahaprompt.app/prompt/lotus-pond-candid-portrait?utm_source=github&utm_medium=awesome-ai-prompts)
+- **Original Source:** https://x.com/DeepBlueX0/status/2095864481427734631

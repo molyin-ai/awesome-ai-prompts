@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "➕ Submit a New AI Prompt"
+    url: "https://ahaprompt.app/submit?utm_source=github&utm_medium=awesome-ai-prompts"
+    about: "Submit your prompt on AhaPrompt — approved prompts automatically sync to this repository."
+  - name: "⚡ Try Prompts Instantly on Molyin"
+    url: "https://molyin.com/try?ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts"
+    about: "Launch Seedance 2.5, Kling 4.0, Veo 3.1, Nano Banana 2.1, GPT Image 2.6 & Seedream 5.5 in one click."
+  - name: "📄 Creator Attribution / DMCA Takedown"
+    url: "https://ahaprompt.app/dmca?utm_source=github&utm_medium=awesome-ai-prompts"
+    about: "Request a creator credit update or content removal (automatically purged on the next sync)."

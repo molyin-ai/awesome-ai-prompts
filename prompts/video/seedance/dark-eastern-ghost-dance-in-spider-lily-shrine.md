@@ -1,0 +1,39 @@
+---
+slug: "dark-eastern-ghost-dance-in-spider-lily-shrine"
+title: "Dark Eastern Ghost Dance in Spider Lily Shrine"
+media_type: "video"
+model: "seedance"
+model_name: "Seedance 2.0"
+provider: "ByteDance"
+categories: ["cinematic", "dark", "gothic"]
+featured: false
+ahaprompt_url: "https://ahaprompt.app/prompt/dark-eastern-ghost-dance-in-spider-lily-shrine?utm_source=github&utm_medium=awesome-ai-prompts"
+source_url: "https://x.com/liluocheng13/status/2105097476273545558"
+created_at: "2026-09-30"
+---
+
+[← Back to Home](../../../README.md) · [More Seedance 2.0 Prompts](../../../models/seedance.md)
+
+# Dark Eastern Ghost Dance in Spider Lily Shrine
+
+[![Try in Molyin](https://img.shields.io/badge/⚡_Try_This_Prompt_in_Molyin-6D28D9?style=for-the-badge)](https://molyin.com/try?type=video&model=seedance-2.0&prompt=Subject+%26+Character%3A+A+mysterious+and+beautiful+young+East+Asian+woman+standing+in+a+ruined+ancient+shrine+surrounded+by+endless+red+spider+lilies+under+a+dark+stormy+sky.+She+wears+an+elegant+black+gothic+traditional-inspired+dress+with+red+accents%2C+long+flowing+sleeves%2C+and+dark+fabric+moving+naturally+with+her+body.+Her+expression+is+cold%2C+melancholic%2C+and+hypnotic+%E2%80%94+a+mixture+of+sadness%2C+loneliness%2C+and+quiet+confidence.+Maintain+the+original+character+appearance%2C+face%2C+hairstyle%2C+outfit+design%2C+and+cinematic+atmosphere.+%E2%B8%BB+Action+%26+Choreography%3A+15-second+intense+cinematic+dance+performance.+The+woman+performs+a+powerful+fusion+of+dark+contemporary+dance%2C+gothic+choreography%2C+and+sharp+hip-hop+inspired+movements.+Her+movements+are+elegant+but+explosive%3A+*+sudden+shoulder+hits+*+sharp+arm+waves+*+dramatic+body+isolations+*+fast+hand+gestures+like+a+ritual+dance+*+powerful+spins+*+flowing+sleeve+movements+*+low+crouching+movements+*+sudden+freezes+matching+the+rhythm+Her+long+sleeves+and+hair+follow+every+movement+with+realistic+physics.+The+dance+feels+like+a+lonely+ghost+performing+a+final+ritual+in+a+forgotten+world.+She+moves+from+stillness+into+explosive+motion%2C+expressing+grief%2C+anger%2C+and+acceptance.+%E2%B8%BB+Camera+Direction%3A+Vertical+cinematic+video+9%3A16+Use+dynamic+movie-style+camera+language%3A+0-3+seconds+*+Start+with+a+slow+cinematic+push-in+from+a+wide+shot.+*+Woman+stands+motionless+in+the+middle+of+the+spider+lily+field.+*+Wind+moves+her+hair+and+dress.+*+Rain+droplets+fall.+3-6+seconds+*+Sudden+beat+drop.+*+Camera+rapidly+circles+around+her.+*+She+begins+sharp+dance+movements.+*+Fast+shoulder+hits+and+arm+movements.+*+Red+spider+lilies+shake+violently+around+her.+6-10+seconds+*+Dynamic+handheld+camera+following+her+movement.+*+Low-angle+shots+showing+power+and+elegance.+*+Quick+cinematic+cuts%3A+*+close-up+of+her+eyes+*+close-up+of+hands+*+flowing+black+fabric+*+footsteps+stepping+through+wet+ground+10-13+seconds+*+She+performs+a+powerful+spin.+*+Camera+rota&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=prompt-seedance) [![AhaPrompt](https://img.shields.io/badge/▶_Watch_HD_Video_on_AhaPrompt-111827?style=for-the-badge)](https://ahaprompt.app/prompt/dark-eastern-ghost-dance-in-spider-lily-shrine?utm_source=github&utm_medium=awesome-ai-prompts)
+
+## Preview
+
+<a href="https://ahaprompt.app/prompt/dark-eastern-ghost-dance-in-spider-lily-shrine?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1790745324114-53gmio.jpg" width="520" alt="Dark Eastern Ghost Dance in Spider Lily Shrine" /></a>
+
+> 🎬 Video preview (0:15). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/dark-eastern-ghost-dance-in-spider-lily-shrine?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+
+## Prompt
+
+```text
+Subject & Character: A mysterious and beautiful young East Asian woman standing in a ruined ancient shrine surrounded by endless red spider lilies under a dark stormy sky. She wears an elegant black gothic traditional-inspired dress with red accents, long flowing sleeves, and dark fabric moving naturally with her body. Her expression is cold, melancholic, and hypnotic — a mixture of sadness, loneliness, and quiet confidence. Maintain the original character appearance, face, hairstyle, outfit design, and cinematic atmosphere. ⸻ Action & Choreography: 15-second intense cinematic dance performance. The woman performs a powerful fusion of dark contemporary dance, gothic choreography, and sharp hip-hop inspired movements. Her movements are elegant but explosive: * sudden shoulder hits * sharp arm waves * dramatic body isolations * fast hand gestures like a ritual dance * powerful spins * flowing sleeve movements * low crouching movements * sudden freezes matching the rhythm Her long sleeves and hair follow every movement with realistic physics. The dance feels like a lonely ghost performing a final ritual in a forgotten world. She moves from stillness into explosive motion, expressing grief, anger, and acceptance. ⸻ Camera Direction: Vertical cinematic video 9:16 Use dynamic movie-style camera language: 0-3 seconds * Start with a slow cinematic push-in from a wide shot. * Woman stands motionless in the middle of the spider lily field. * Wind moves her hair and dress. * Rain droplets fall. 3-6 seconds * Sudden beat drop. * Camera rapidly circles around her. * She begins sharp dance movements. * Fast shoulder hits and arm movements. * Red spider lilies shake violently around her. 6-10 seconds * Dynamic handheld camera following her movement. * Low-angle shots showing power and elegance. * Quick cinematic cuts: * close-up of her eyes * close-up of hands * flowing black fabric * footsteps stepping through wet ground 10-13 seconds * She performs a powerful spin. * Camera rotates with her. * Hair and sleeves create a circular motion. * Fog swirls around her like a supernatural force. 13-15 seconds * Music suddenly slows. * She stops moving. * Camera pulls far away. * She becomes a lonely silhouette surrounded by endless red flowers. * A single red spider lily petal falls in front of the lens. ⸻ Environment & Lighting: Dark abandoned Japanese-inspired shrine ruins. Heavy rain, wet stone ground, dense fog. Cold blue cinematic lighting mixed with deep crimson highlights from spider lilies. The atmosphere is: * beautiful * tragic * mysterious * supernatural * elegant horror The environment itself reacts to her dance: * flowers sway with her movements * fog follows her motion * rain splashes with footsteps * shadows move subtly on the walls ⸻ Camera Style: IMAX cinematic photography. Dynamic camera movement: * orbit camera * low-angle tracking shot * fast dolly movement * smooth handheld realism * dramatic close-ups * slow motion moments High-quality cinematic dance film aesthetic. Realistic human motion, natural body physics, detailed fabric movement. ⸻ Visual Style: Silent Hill f inspired atmosphere. Dark Japanese gothic fantasy. Cinematic realism. Cold blue and blood-red color palette. Ultra realistic skin texture. 35mm film grain. High contrast lighting. Moody, emotional, haunting beauty. ⸻ Negative Prompt: static image, boring movement, stiff body, robotic dance, bad anatomy, distorted face, extra limbs, unrealistic physics, cartoon style, excessive visual effects, bright colors, modern nightclub, casual streetwear, comedy expression, low quality, frame interpolation artifacts, watermark, text, logo.
+```
+
+## Metadata
+
+- **Model:** [Seedance 2.0](../../../models/seedance.md) (ByteDance)
+- **Media Type:** `video`
+- **Categories:** `Cinematic`, `Dark`, `Gothic`
+- **Full Page:** [AhaPrompt](https://ahaprompt.app/prompt/dark-eastern-ghost-dance-in-spider-lily-shrine?utm_source=github&utm_medium=awesome-ai-prompts)
+- **Original Source:** https://x.com/liluocheng13/status/2105097476273545558

@@ -1,0 +1,97 @@
+---
+slug: "minimalist-black-and-white-striped-comic-women"
+title: "Minimalist Black and White Striped Comic Women"
+media_type: "image"
+model: "gpt-image-2-6"
+model_name: "GPT Image 2.6"
+provider: "OpenAI"
+categories: ["black-and-white", "comic", "minimalist"]
+featured: false
+ahaprompt_url: "https://ahaprompt.app/prompt/minimalist-black-and-white-striped-comic-women?utm_source=github&utm_medium=awesome-ai-prompts"
+source_url: "https://x.com/DeepBlueX0/status/2123798311673204788"
+created_at: "2026-11-24"
+---
+
+[← Back to Home](../../../README.md) · [More GPT Image 2.6 Prompts](../../../models/gpt-image-2-6.md)
+
+# Minimalist Black and White Striped Comic Women
+
+[![Try in Molyin](https://img.shields.io/badge/⚡_Try_This_Prompt_in_Molyin-6D28D9?style=for-the-badge)](https://molyin.com/try?type=image&model=gpt-image-2-6-flare&prompt=%E6%9E%81%E7%AE%80%E9%BB%91%E7%99%BD%E6%9D%A1%E7%BA%B9+%C3%97+%E6%80%A7%E6%84%9F%E5%A5%B3%E6%80%A7%E6%BC%AB%E7%94%BB+%C3%97+%E6%AD%A3%E8%B4%9F%E5%BD%A2%E8%89%BA%E6%9C%AF+%C3%97+%E5%85%89%E5%AD%A6%E8%A7%86%E8%A7%89%E9%94%99%E8%A7%89%E3%80%82%0A%0A%E3%80%90%E4%BA%BA%E7%89%A9%E4%B8%8E%E6%80%A7%E6%84%9F%E6%B0%9B%E5%9B%B4%E3%80%91%0A%0A%E6%AF%8F%E5%BC%A0%E7%8B%AC%E7%AB%8B%E5%A1%91%E9%80%A0%E4%B8%80%E4%BD%8D%E5%85%B7%E6%9C%89%E9%B2%9C%E6%98%8E%E5%A5%B3%E6%80%A7%E9%AD%85%E5%8A%9B%E7%9A%84%E6%88%90%E5%B9%B4%E6%BC%AB%E7%94%BB%E5%A5%B3%E6%80%A7%E3%80%82%0A%0A%E4%BA%BA%E7%89%A9%E6%88%90%E7%86%9F%E3%80%81%E6%80%A7%E6%84%9F%E3%80%81%E8%BF%B7%E4%BA%BA%EF%BC%8C%E8%BA%AB%E6%9D%90%E9%AB%98%E6%8C%91%E4%BF%AE%E9%95%BF%EF%BC%8C%E8%85%B0%E7%BA%BF%E7%BA%A4%E7%BB%86%EF%BC%8C%E6%9B%B2%E7%BA%BF%E8%87%AA%E7%84%B6%E9%A5%B1%E6%BB%A1%EF%BC%8C%E5%85%B7%E6%9C%89%E4%BC%98%E9%9B%85%E8%80%8C%E5%AF%8C%E6%9C%89%E8%A1%A8%E7%8E%B0%E5%8A%9B%E7%9A%84%E8%BA%AB%E4%BD%93%E8%BD%AE%E5%BB%93%E3%80%82%0A%0A%E8%87%AA%E7%94%B1%E6%8E%A2%E7%B4%A2%E5%86%B7%E8%89%B3%E3%80%81%E6%85%B5%E6%87%92%E3%80%81%E5%A6%A9%E5%AA%9A%E3%80%81%E4%BF%8F%E7%9A%AE%E3%80%81%E7%A5%9E%E7%A7%98%E6%88%96%E8%87%AA%E4%BF%A1%E7%9A%84%E6%B0%94%E8%B4%A8%E3%80%82%0A%0A%E9%80%9A%E8%BF%87%E5%AF%8C%E6%9C%89%E5%90%B8%E5%BC%95%E5%8A%9B%E7%9A%84%E7%9C%BC%E7%A5%9E%E3%80%81%E5%BE%AE%E5%A6%99%E8%A1%A8%E6%83%85%E3%80%81%E8%82%A9%E9%A2%88%E6%9B%B2%E7%BA%BF%E3%80%81%E8%85%B0%E8%87%80%E8%BD%AC%E6%8A%98%E4%B8%8E%E8%87%AA%E7%84%B6%E8%88%92%E5%B1%95%E7%9A%84%E8%BA%AB%E4%BD%93%E8%AF%AD%E8%A8%80%EF%BC%8C%E8%90%A5%E9%80%A0%E5%BC%BA%E7%83%88%E8%80%8C%E5%85%8B%E5%88%B6%E7%9A%84%E5%BC%A0%E5%8A%9B%E3%80%82%0A%0A%E6%9C%8D%E8%A3%85%E6%A0%B9%E6%8D%AE%E4%BA%BA%E7%89%A9%E6%B0%94%E8%B4%A8%E5%92%8C%E5%A7%BF%E6%80%81%E8%87%AA%E7%94%B1%E8%AE%BE%E8%AE%A1%EF%BC%8C%E5%8F%AF%E9%87%87%E7%94%A8%E4%BF%AE%E8%BA%AB%E3%80%81%E9%9C%B2%E8%82%A9%E3%80%81%E9%9C%B2%E8%83%8C%E3%80%81%E5%8D%95%E8%82%A9%E3%80%81%E9%AB%98%E5%BC%80%E5%8F%89%E7%AD%89%E6%97%B6%E5%B0%9A%E5%89%AA%E8%A3%81%EF%BC%8C%E8%A1%A8%E7%8E%B0%E5%A5%B3%E6%80%A7%E9%AD%85%E5%8A%9B%E3%80%82%0A%0A%E3%80%90%E6%9E%81%E7%AE%80%E9%BB%91%E7%99%BD%E6%BC%AB%E7%94%BB%E3%80%91%0A%0A%E8%9E%8D%E5%90%88%E6%88%90%E7%86%9F%E6%97%B6%E5%B0%9A%E6%BC%AB%E7%94%BB%E4%B8%8E%E6%9E%81%E7%AE%80%E5%B9%B3%E9%9D%A2%E8%89%BA%E6%9C%AF%E3%80%82%0A%0A%E4%BB%A5%E7%BA%AF%E9%BB%91%E4%B8%8E%E7%BA%AF%E7%99%BD%E4%B8%A4%E7%A7%8D%E8%89%B2%E5%9D%97%E6%9E%84%E6%88%90%E7%94%BB%E9%9D%A2%EF%BC%8C%E4%BD%BF%E7%94%A8%E7%AE%80%E6%B4%81%E6%B5%81%E7%95%85%E7%9A%84%E6%BC%AB%E7%94%BB%E7%BA%BF%E6%9D%A1%E3%80%81%E5%A4%A7%E9%9D%A2%E7%A7%AF%E7%BA%AF%E8%89%B2%E5%89%AA%E5%BD%B1%E5%92%8C%E6%B8%85%E6%99%B0%E7%9A%84%E6%AD%A3%E8%B4%9F%E5%BD%A2%E5%85%B3%E7%B3%BB%E3%80%82%0A%0A%E7%AE%80%E5%8C%96%E5%A4%B4%E5%8F%91%E3%80%81%E4%BA%94%E5%AE%98%E3%80%81%E6%9C%8D%E8%A3%85%E4%B8%8E%E4%BA%BA%E4%BD%93%E7%BB%86%E8%8A%82%EF%BC%8C%E4%BF%9D%E7%95%99%E6%9C%80%E6%9C%89%E8%A1%A8%E7%8E%B0%E5%8A%9B%E7%9A%84%E7%9C%BC%E7%9D%9B%E3%80%81%E5%98%B4%E5%94%87%E3%80%81%E8%BD%AE%E5%BB%93%E5%8F%8A%E8%BA%AB%E4%BD%93%E6%9B%B2%E7%BA%BF%E3%80%82%0A%0A%E4%BA%BA%E7%89%A9%E9%80%A0%E5%9E%8B%E5%85%B7%E6%9C%89%E9%B2%9C%E6%98%8E%E6%BC%AB%E7%94%BB%E6%84%9F%EF%BC%8C%E5%90%8C%E6%97%B6%E4%BF%9D%E6%8C%81%E6%88%90%E7%86%9F%E3%80%81%E6%97%B6%E5%B0%9A%E4%B8%8E%E4%BC%98%E9%9B%85%E3%80%82%0A%0A%E3%80%90%E9%BB%91%E7%99%BD%E6%9D%A1%E7%BA%B9%E8%A7%86%E8%A7%89%E6%9C%BA%E5%88%B6%E3%80%91%0A%0A%E9%BB%91%E7%99%BD%E6%9D%A1%E7%BA%B9%E6%98%AF%E6%95%B4%E5%BC%A0%E4%BD%9C%E5%93%81%E7%9A%84%E6%A0%B8%E5%BF%83%E8%A7%86%E8%A7%89%E5%85%83%E7%B4%A0%E3%80%82%0A%0A%E6%AF%8F%E5%BC%A0%E7%8B%AC%E7%AB%8B%E6%8E%A2%E7%B4%A2%E4%B8%80%E7%A7%8D%E5%85%B7%E6%9C%89%E5%88%9B%E6%84%8F%E7%9A%84%E6%9D%A1%E7%BA%B9%E4%B8%8E%E4%BA%BA%E4%BD%93%E5%85%B3%E7%B3%BB%EF%BC%8C%E5%8C%85%E6%8B%AC%E6%9D%A1%E7%BA%B9%E9%9A%90%E8%BA%AB%E3%80%81%E8%BD%AE%E5%BB%93%E6%98%BE%E5%BD%A2%E3%80%81%E9%BB%91%E7%99%BD%E5%8F%8D%E7%9B%B8%E3%80%81%E6%9B%B2%E7%BA%BF%E6%89%AD%E6%9B%B2%E3%80%81%E8%B4%9F%E7%A9%BA%E9%97%B4%E9%94%99%E8%A7%89%E3%80%81%E5%9B%BE%E6%A1%88%E9%81%AE%E6%8C%A1%E6%88%96%E5%85%B6%E4%BB%96%E6%9C%89%E8%B6%A3%E7%9A%84%E8%A7%86%E8%A7%89%E6%9C%BA%E5%88%B6%E3%80%82%0A%0A%E6%9D%A1%E7%BA%B9%E5%8F%AF%E4%BB%A5%E8%9E%8D%E5%85%A5%E6%9C%8D%E8%A3%85%E3%80%81%E8%83%8C%E6%99%AF%E3%80%81%E4%BA%BA%E7%89%A9%E5%89%AA%E5%BD%B1%E6%88%96%E7%94%BB%E9%9D%A2%E7%9A%84%E5%B1%80%E9%83%A8%E7%BB%93%E6%9E%84%E3%80%82%0A%0A%E6%A0%B9%E6%8D%AE%E4%BA%BA%E4%BD%93%E6%9B%B2%E7%BA%BF%E8%87%AA%E7%84%B6%E6%94%B9%E5%8F%98%E6%9D%A1%E7%BA%B9%E7%9A%84%E6%96%B9%E5%90%91%E3%80%81%E9%97%B4%E8%B7%9D%E5%92%8C%E5%BC%A7%E5%BA%A6%EF%BC%8C%E8%AE%A9%E6%9D%A1%E7%BA%B9%E4%B8%8E%E4%BA%BA%E7%89%A9%E5%A7%BF%E6%80%81%E5%BD%A2%E6%88%90%E6%9C%89%E6%84%8F%E4%B9%89%E7%9A%84%E8%A7%86%E8%A7%89%E8%81%94%E7%B3%BB%E3%80%82%0A%0A%E6%AF%8F%E5%BC%A0%E7%AA%81%E5%87%BA%E4%B8%80%E7%A7%8D%E4%B8%BB%E5%AF%BC%E6%9C%BA%E5%88%B6%EF%BC%8C%E4%BF%9D%E6%8C%81%E5%9B%BE%E6%A1%88%E7%AE%80%E7%BB%83%E3%80%81%E8%8A%82%E5%A5%8F%E9%B2%9C%E6%98%8E%E3%80%81%E8%BD%AE%E5%BB%93%E6%B8%85%E6%A5%9A%E3%80%82%0A%0A%E3%80%90%E6%9E%84%E5%9B%BE%E4%B8%8E%E5%BC%80%E6%94%BE%E6%8A%BD%E5%8D%A1%E3%80%91%0A%0A%E4%BA%BA%E7%89%A9%E5%A7%BF%E6%80%81%E3%80%81%E7%A5%9E%E6%83%85%E3%80%81%E6%9C%8D%E8%A3%85%E3%80%81%E6%9C%BA%E4%BD%8D%E3%80%81%E6%99%AF%E5%88%AB%E3%80%81%E7%94%BB%E9%9D%A2%E7%BB%93%E6%9E%84%E5%92%8C%E6%9D%A1%E7%BA%B9%E6%9C%BA%E5%88%B6%E5%9D%87%E5%8F%AF%E8%87%AA%E7%94%B1%E5%8F%98%E5%8C%96%E3%80%82%0A%0A%E5%A4%A7%E8%83%86%E6%8E%A2%E7%B4%A2%E8%BF%91%E6%99%AF%E3%80%81%E5%85%A8%E8%BA%AB%E3%80%81%E8%83%8C%E5%BD%B1%E3%80%81%E4%BE%A7%E8%BA%AB%E3%80%81%E5%B1%80%E9%83%A8%E7%89%B9%E5%86%99%E3%80%81%E6%85%B5%E6%87%92%E5%9D%90%E5%A7%BF%E3%80%81%E8%88%92%E5%B1%95%E5%8D%A7%E5%A7%BF%E5%8F%8A%E5%AF%8C%E6%9C%89%E5%A5%B3%E6%80%A7%E9%AD%85%E5%8A%9B%E7%9A%84%E5%8A%A8%E6%80%81%E7%9E%AC%E9%97%B4%E3%80%82%0A%0A%E5%85%81%E8%AE%B8%E5%A4%A7%E8%83%86%E8%A3%81%E5%88%87%E3%80%81%E9%9D%9E%E5%AF%B9%E7%A7%B0%E6%9E%84%E5%9B%BE%E3%80%81%E5%A4%A7%E9%9D%A2%E7%A7%AF%E7%95%99%E7%99%BD%E5%92%8C%E4%BA%BA%E7%89%A9%E4%B8%8E%E8%83%8C%E6%99%AF%E7%9A%84%E5%B7%A7%E5%A6%99%E8%9E%8D%E5%90%88%E3%80%82%0A%0A%E4%BC%98%E5%85%88%E4%BF%9D%E8%AF%81%E5%8D%95%E5%BC%A0%E4%BD%9C%E5%93%81%E5%85%B7%E6%9C%89%E5%BC%BA%E7%83%88%E7%9A%84%E8%A7%86%E8%A7%89%E5%90%B8%E5%BC%95%E5%8A%9B%E3%80%81%E6%B8%85%E6%99%B0%E7%9A%84%E5%A5%B3%E6%80%A7%E8%BD%AE%E5%BB%93%E5%92%8C%E7%8B%AC%E7%89%B9%E7%9A%84%E8%89%BA%E6%9C%AF%E8%B6%A3%E5%91%B3%E3%80%82%0A%0A%E3%80%90%E7%94%BB%E9%9D%A2%E5%91%88%E7%8E%B0%E3%80%91%0A%0A%E7%8E%B0%E4%BB%A3%E6%9E%81%E7%AE%80%E9%BB%91%E7%99%BD%E6%BC%AB%E7%94%BB%E6%B5%B7%E6%8A%A5%E3%80%82%0A%0A%E7%BA%AF%E7%B2%B9%E7%9A%84%E9%BB%91%E7%99%BD%E5%85%B3%E7%B3%BB%EF%BC%8C%E5%B9%B2%E5%87%80%E7%9A%84%E8%BE%B9%E7%BC%98%EF%BC%8C%E6%B8%85%E6%99%B0%E7%9A%84%E8%A7%86%E8%A7%89%E7%84%A6%E7%82%B9%EF%BC%8C%E5%A4%A7%E7%89%87%E7%95%99%E7%99%BD%E3%80%82%0A%0A%E6%80%A7%E6%84%9F%E3%80%81%E7%A5%9E%E7%A7%98%E3%80%81%E4%BC%98%E9%9B%85%EF%BC%8C%E5%AF%8C%E6%9C%89%E6%83%B3%E8%B1%A1%E7%A9%BA%E9%97%B4%E3%80%82%0A%0A%E5%8D%95%E5%BC%A0%E7%8B%AC%E7%AB%8B%E4%BD%9C%E5%93%81%EF%BC%8C%E6%97%A0%E5%88%86%E5%B1%8F%EF%BC%8C%E6%97%A0%E5%A4%9A%E6%A0%BC%E6%BC%AB%E7%94%BB%E3%80%82%0A%0A9%3A16%E7%AB%96%E7%89%88%E3%80%82%0A%0A%E5%B7%A6%E4%B8%8B%E7%AD%BE%E5%90%8D%EF%BC%9A%E6%B7%B1%E8%93%9D%E8%89%B2%E5%AE%9E%E5%BF%83%E5%9C%86%E7%82%B9%E5%9C%A8%E5%89%8D%EF%BC%8C%E7%99%BD%E8%89%B2%E6%89%8B%E5%86%99%E4%BD%93+DeepBlue+%E5%9C%A8%E5%90%8E%0A%0An%3D10&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=prompt-gpt-image-2-6) [![AhaPrompt](https://img.shields.io/badge/▶_View_Details_on_AhaPrompt-111827?style=for-the-badge)](https://ahaprompt.app/prompt/minimalist-black-and-white-striped-comic-women?utm_source=github&utm_medium=awesome-ai-prompts)
+
+## Preview
+
+<a href="https://ahaprompt.app/prompt/minimalist-black-and-white-striped-comic-women?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1795531838814-qifr7w.jpg" width="520" alt="Minimalist Black and White Striped Comic Women" /></a>
+
+## Prompt
+
+```text
+极简黑白条纹 × 性感女性漫画 × 正负形艺术 × 光学视觉错觉。
+
+【人物与性感氛围】
+
+每张独立塑造一位具有鲜明女性魅力的成年漫画女性。
+
+人物成熟、性感、迷人，身材高挑修长，腰线纤细，曲线自然饱满，具有优雅而富有表现力的身体轮廓。
+
+自由探索冷艳、慵懒、妩媚、俏皮、神秘或自信的气质。
+
+通过富有吸引力的眼神、微妙表情、肩颈曲线、腰臀转折与自然舒展的身体语言，营造强烈而克制的张力。
+
+服装根据人物气质和姿态自由设计，可采用修身、露肩、露背、单肩、高开叉等时尚剪裁，表现女性魅力。
+
+【极简黑白漫画】
+
+融合成熟时尚漫画与极简平面艺术。
+
+以纯黑与纯白两种色块构成画面，使用简洁流畅的漫画线条、大面积纯色剪影和清晰的正负形关系。
+
+简化头发、五官、服装与人体细节，保留最有表现力的眼睛、嘴唇、轮廓及身体曲线。
+
+人物造型具有鲜明漫画感，同时保持成熟、时尚与优雅。
+
+【黑白条纹视觉机制】
+
+黑白条纹是整张作品的核心视觉元素。
+
+每张独立探索一种具有创意的条纹与人体关系，包括条纹隐身、轮廓显形、黑白反相、曲线扭曲、负空间错觉、图案遮挡或其他有趣的视觉机制。
+
+条纹可以融入服装、背景、人物剪影或画面的局部结构。
+
+根据人体曲线自然改变条纹的方向、间距和弧度，让条纹与人物姿态形成有意义的视觉联系。
+
+每张突出一种主导机制，保持图案简练、节奏鲜明、轮廓清楚。
+
+【构图与开放抽卡】
+
+人物姿态、神情、服装、机位、景别、画面结构和条纹机制均可自由变化。
+
+大胆探索近景、全身、背影、侧身、局部特写、慵懒坐姿、舒展卧姿及富有女性魅力的动态瞬间。
+
+允许大胆裁切、非对称构图、大面积留白和人物与背景的巧妙融合。
+
+优先保证单张作品具有强烈的视觉吸引力、清晰的女性轮廓和独特的艺术趣味。
+
+【画面呈现】
+
+现代极简黑白漫画海报。
+
+纯粹的黑白关系，干净的边缘，清晰的视觉焦点，大片留白。
+
+性感、神秘、优雅，富有想象空间。
+
+单张独立作品，无分屏，无多格漫画。
+
+9:16竖版。
+
+左下签名：深蓝色实心圆点在前，白色手写体 DeepBlue 在后
+
+n=10
+```
+
+## Metadata
+
+- **Model:** [GPT Image 2.6](../../../models/gpt-image-2-6.md) (OpenAI)
+- **Media Type:** `image`
+- **Categories:** `Black & White`, `Comic`, `Minimalist`
+- **Full Page:** [AhaPrompt](https://ahaprompt.app/prompt/minimalist-black-and-white-striped-comic-women?utm_source=github&utm_medium=awesome-ai-prompts)
+- **Original Source:** https://x.com/DeepBlueX0/status/2123798311673204788
