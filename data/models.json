@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T00:51:19.418Z",
-  "total": 25,
+  "generatedAt": "2026-12-04T05:38:05.728Z",
+  "total": 26,
   "models": [
     {
       "slug": "seedance-2-5",
@@ -12,7 +12,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 1004,
+      "count": 1143,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=seedance-2.5&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedance-2-5",
       "ahapromptUrl": "https://ahaprompt.app/models/seedance-2-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/seedance-2-5.md"
@@ -27,7 +27,7 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 638,
+      "count": 654,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2-5-flare&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2-5",
       "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/gpt-image-2-5.md"
@@ -42,7 +42,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 325,
+      "count": 337,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=minimax-h3&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-minimax-h3",
       "ahapromptUrl": "https://ahaprompt.app/models/minimax-h3?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/minimax-h3.md"
@@ -72,7 +72,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 207,
+      "count": 218,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=seedance-2.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedance",
       "ahapromptUrl": "https://ahaprompt.app/models/seedance?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/seedance.md"
@@ -87,10 +87,25 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 167,
+      "count": 174,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-2&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana",
       "ahapromptUrl": "https://ahaprompt.app/models/nano-banana?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/nano-banana.md"
+    },
+    {
+      "slug": "gpt-image-2-6",
+      "name": "GPT Image 2.6",
+      "description": "OpenAI's GPT Image 2.6 — 50% faster than Images 2.5, with looping GIF and SVG vector output, region-marked edits, and a complexity control that separates scene planning from render quality.",
+      "providerSlug": "openai",
+      "providerName": "OpenAI",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 154,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2-6-flare&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2-6",
+      "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2-6?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/gpt-image-2-6.md"
     },
     {
       "slug": "wan-3-0",
@@ -102,25 +117,10 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 110,
+      "count": 115,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=wan-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-wan-3-0",
       "ahapromptUrl": "https://ahaprompt.app/models/wan-3-0?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/wan-3-0.md"
-    },
-    {
-      "slug": "nano-banana-pro",
-      "name": "Nano Banana Pro",
-      "description": "Google's Gemini image flagship with 4K output, Thinking mode and search grounding for reference-accurate results.",
-      "providerSlug": "google",
-      "providerName": "Google",
-      "mediaTypes": [
-        "image"
-      ],
-      "primaryMediaType": "image",
-      "count": 85,
-      "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana-pro",
-      "ahapromptUrl": "https://ahaprompt.app/models/nano-banana-pro?utm_source=github&utm_medium=awesome-ai-prompts",
-      "page": "models/nano-banana-pro.md"
     },
     {
       "slug": "grok-imagine",
@@ -133,7 +133,7 @@
         "image"
       ],
       "primaryMediaType": "video",
-      "count": 84,
+      "count": 102,
       "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-grok-imagine",
       "ahapromptUrl": "https://ahaprompt.app/models/grok-imagine?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/grok-imagine.md"
@@ -148,10 +148,25 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 80,
+      "count": 95,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-2-1&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana-2-1",
       "ahapromptUrl": "https://ahaprompt.app/models/nano-banana-2-1?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/nano-banana-2-1.md"
+    },
+    {
+      "slug": "nano-banana-pro",
+      "name": "Nano Banana Pro",
+      "description": "Google's Gemini image flagship with 4K output, Thinking mode and search grounding for reference-accurate results.",
+      "providerSlug": "google",
+      "providerName": "Google",
+      "mediaTypes": [
+        "image"
+      ],
+      "primaryMediaType": "image",
+      "count": 87,
+      "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana-pro",
+      "ahapromptUrl": "https://ahaprompt.app/models/nano-banana-pro?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/nano-banana-pro.md"
     },
     {
       "slug": "kling-4",
@@ -163,7 +178,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 68,
+      "count": 86,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-4.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-4",
       "ahapromptUrl": "https://ahaprompt.app/models/kling-4?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/kling-4.md"
@@ -178,25 +193,10 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 63,
+      "count": 73,
       "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-claude-opus-5-5",
       "ahapromptUrl": "https://ahaprompt.app/models/claude-opus-5-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/claude-opus-5-5.md"
-    },
-    {
-      "slug": "gpt-image-2-6",
-      "name": "GPT Image 2.6",
-      "description": "OpenAI's GPT Image 2.6 — 50% faster than Images 2.5, with looping GIF and SVG vector output, region-marked edits, and a complexity control that separates scene planning from render quality.",
-      "providerSlug": "openai",
-      "providerName": "OpenAI",
-      "mediaTypes": [
-        "image"
-      ],
-      "primaryMediaType": "image",
-      "count": 59,
-      "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2-6-flare&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2-6",
-      "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2-6?utm_source=github&utm_medium=awesome-ai-prompts",
-      "page": "models/gpt-image-2-6.md"
     },
     {
       "slug": "seedream-5",
@@ -208,10 +208,25 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 52,
+      "count": 53,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=seedream-5-0-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedream-5",
       "ahapromptUrl": "https://ahaprompt.app/models/seedream-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/seedream-5.md"
+    },
+    {
+      "slug": "kling-3",
+      "name": "Kling 3",
+      "description": "Kuaishou's Kling 3 — cinematic multi-shot video in native 4K, with synchronized audio and lip-sync.",
+      "providerSlug": "kuaishou",
+      "providerName": "Kuaishou",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 52,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-3",
+      "ahapromptUrl": "https://ahaprompt.app/models/kling-3?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/kling-3.md"
     },
     {
       "slug": "gpt-astra",
@@ -239,25 +254,10 @@
         "video"
       ],
       "primaryMediaType": "image",
-      "count": 41,
+      "count": 42,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=flux-2-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-flux-3",
       "ahapromptUrl": "https://ahaprompt.app/models/flux-3?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/flux-3.md"
-    },
-    {
-      "slug": "kling-3",
-      "name": "Kling 3",
-      "description": "Kuaishou's Kling 3 — cinematic multi-shot video in native 4K, with synchronized audio and lip-sync.",
-      "providerSlug": "kuaishou",
-      "providerName": "Kuaishou",
-      "mediaTypes": [
-        "video"
-      ],
-      "primaryMediaType": "video",
-      "count": 40,
-      "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-3",
-      "ahapromptUrl": "https://ahaprompt.app/models/kling-3?utm_source=github&utm_medium=awesome-ai-prompts",
-      "page": "models/kling-3.md"
     },
     {
       "slug": "runway-gen-4",
@@ -266,13 +266,29 @@
       "providerSlug": "runway",
       "providerName": "Runway",
       "mediaTypes": [
-        "video"
+        "video",
+        "image"
       ],
       "primaryMediaType": "video",
-      "count": 28,
+      "count": 31,
       "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-runway-gen-4",
       "ahapromptUrl": "https://ahaprompt.app/models/runway-gen-4?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/runway-gen-4.md"
+    },
+    {
+      "slug": "magi-2",
+      "name": "MAGI-2",
+      "description": "Sand.ai's MAGI-2 — a frontier 480B MoE video model generating 4–30s 1080p clips with native synchronized audio and up to 20 omni-reference media inputs.",
+      "providerSlug": "sand-ai",
+      "providerName": "Sand.ai",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 13,
+      "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-magi-2",
+      "ahapromptUrl": "https://ahaprompt.app/models/magi-2?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/magi-2.md"
     },
     {
       "slug": "seedream-5-5",
@@ -284,7 +300,7 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 7,
+      "count": 9,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=seedream-5-5&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedream-5-5",
       "ahapromptUrl": "https://ahaprompt.app/models/seedream-5-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/seedream-5-5.md"
