@@ -6,7 +6,7 @@ model: "minimax-h3"
 model_name: "MiniMax H3"
 provider: "MiniMax"
 categories: ["animation", "fashion", "music-video"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/pink-signal-y2k-fashion-mv?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/ImaStudio_ai/status/2127962543511756852"
 created_at: "2026-12-02"

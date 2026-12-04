@@ -6,7 +6,7 @@ model: "seedance-2-5"
 model_name: "Seedance 2.5"
 provider: "ByteDance"
 categories: ["3d-render", "anime", "cinematic"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/japanese-girl-and-pets-cinematic-montage?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/iamzvai/status/2127606112614592710"
 created_at: "2026-12-01"

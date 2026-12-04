@@ -6,7 +6,7 @@ model: "seedance-2-5"
 model_name: "Seedance 2.5"
 provider: "ByteDance"
 categories: ["anime", "cinematic", "realistic"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/paris-cherry-blossom-cinematic-action-sequence?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/ZarnishNael/status/2125095250725396946"
 created_at: "2026-11-24"
@@ -22,7 +22,7 @@ created_at: "2026-11-24"
 
 <a href="https://ahaprompt.app/prompt/paris-cherry-blossom-cinematic-action-sequence?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1795532349503-38c1aj.jpg" width="520" alt="Paris Cherry Blossom Cinematic Action Sequence" /></a>
 
-> 🎬 Video preview (0:30). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/paris-cherry-blossom-cinematic-action-sequence?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+> 🎬 Video preview. [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/paris-cherry-blossom-cinematic-action-sequence?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
 
 ## Prompt
 

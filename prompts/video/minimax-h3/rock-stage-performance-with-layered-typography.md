@@ -6,7 +6,7 @@ model: "minimax-h3"
 model_name: "MiniMax H3"
 provider: "MiniMax"
 categories: ["cinematic", "dramatic", "music-video"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/rock-stage-performance-with-layered-typography?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/Israa_Ali2077/status/2123141874756006344"
 created_at: "2026-11-20"
@@ -22,7 +22,7 @@ created_at: "2026-11-20"
 
 <a href="https://ahaprompt.app/prompt/rock-stage-performance-with-layered-typography?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1795187173843-2btdhg.jpg" width="520" alt="Rock Stage Performance With Layered Typography" /></a>
 
-> 🎬 Video preview (0:15). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/rock-stage-performance-with-layered-typography?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+> 🎬 Video preview. [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/rock-stage-performance-with-layered-typography?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
 
 ## Prompt
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:38:05.728Z",
+  "generatedAt": "2026-12-04T06:44:02.638Z",
   "total": 26,
   "models": [
     {
@@ -12,7 +12,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 1143,
+      "count": 1116,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=seedance-2.5&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedance-2-5",
       "ahapromptUrl": "https://ahaprompt.app/models/seedance-2-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/seedance-2-5.md"
@@ -27,7 +27,7 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 654,
+      "count": 653,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2-5-flare&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2-5",
       "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/gpt-image-2-5.md"
@@ -42,7 +42,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 337,
+      "count": 336,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=minimax-h3&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-minimax-h3",
       "ahapromptUrl": "https://ahaprompt.app/models/minimax-h3?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/minimax-h3.md"
@@ -72,7 +72,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 218,
+      "count": 217,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=seedance-2.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedance",
       "ahapromptUrl": "https://ahaprompt.app/models/seedance?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/seedance.md"
@@ -87,7 +87,7 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 174,
+      "count": 173,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-2&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana",
       "ahapromptUrl": "https://ahaprompt.app/models/nano-banana?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/nano-banana.md"
@@ -102,7 +102,7 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 154,
+      "count": 145,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=gpt-image-2-6-flare&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-image-2-6",
       "ahapromptUrl": "https://ahaprompt.app/models/gpt-image-2-6?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/gpt-image-2-6.md"
@@ -117,7 +117,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 115,
+      "count": 113,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=wan-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-wan-3-0",
       "ahapromptUrl": "https://ahaprompt.app/models/wan-3-0?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/wan-3-0.md"
@@ -133,7 +133,7 @@
         "image"
       ],
       "primaryMediaType": "video",
-      "count": 102,
+      "count": 100,
       "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-grok-imagine",
       "ahapromptUrl": "https://ahaprompt.app/models/grok-imagine?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/grok-imagine.md"
@@ -148,7 +148,7 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 95,
+      "count": 92,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-2-1&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana-2-1",
       "ahapromptUrl": "https://ahaprompt.app/models/nano-banana-2-1?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/nano-banana-2-1.md"
@@ -163,7 +163,7 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 87,
+      "count": 86,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=nano-banana-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-nano-banana-pro",
       "ahapromptUrl": "https://ahaprompt.app/models/nano-banana-pro?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/nano-banana-pro.md"
@@ -178,7 +178,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 86,
+      "count": 85,
       "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-4.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-4",
       "ahapromptUrl": "https://ahaprompt.app/models/kling-4?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/kling-4.md"
@@ -193,7 +193,7 @@
         "video"
       ],
       "primaryMediaType": "video",
-      "count": 73,
+      "count": 72,
       "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-claude-opus-5-5",
       "ahapromptUrl": "https://ahaprompt.app/models/claude-opus-5-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/claude-opus-5-5.md"
@@ -208,25 +208,10 @@
         "image"
       ],
       "primaryMediaType": "image",
-      "count": 53,
+      "count": 52,
       "molyinTryUrl": "https://molyin.com/try?type=image&model=seedream-5-0-pro&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-seedream-5",
       "ahapromptUrl": "https://ahaprompt.app/models/seedream-5?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/seedream-5.md"
-    },
-    {
-      "slug": "kling-3",
-      "name": "Kling 3",
-      "description": "Kuaishou's Kling 3 — cinematic multi-shot video in native 4K, with synchronized audio and lip-sync.",
-      "providerSlug": "kuaishou",
-      "providerName": "Kuaishou",
-      "mediaTypes": [
-        "video"
-      ],
-      "primaryMediaType": "video",
-      "count": 52,
-      "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-3",
-      "ahapromptUrl": "https://ahaprompt.app/models/kling-3?utm_source=github&utm_medium=awesome-ai-prompts",
-      "page": "models/kling-3.md"
     },
     {
       "slug": "gpt-astra",
@@ -242,6 +227,21 @@
       "molyinTryUrl": "https://molyin.com/try?type=video&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-gpt-astra",
       "ahapromptUrl": "https://ahaprompt.app/models/gpt-astra?utm_source=github&utm_medium=awesome-ai-prompts",
       "page": "models/gpt-astra.md"
+    },
+    {
+      "slug": "kling-3",
+      "name": "Kling 3",
+      "description": "Kuaishou's Kling 3 — cinematic multi-shot video in native 4K, with synchronized audio and lip-sync.",
+      "providerSlug": "kuaishou",
+      "providerName": "Kuaishou",
+      "mediaTypes": [
+        "video"
+      ],
+      "primaryMediaType": "video",
+      "count": 45,
+      "molyinTryUrl": "https://molyin.com/try?type=video&model=kling-3.0&ref=github_prompts&utm_source=github&utm_medium=awesome-ai-prompts&utm_campaign=model-kling-3",
+      "ahapromptUrl": "https://ahaprompt.app/models/kling-3?utm_source=github&utm_medium=awesome-ai-prompts",
+      "page": "models/kling-3.md"
     },
     {
       "slug": "flux-3",

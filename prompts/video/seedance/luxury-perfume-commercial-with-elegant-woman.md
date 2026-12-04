@@ -6,7 +6,7 @@ model: "seedance"
 model_name: "Seedance 2.0"
 provider: "ByteDance"
 categories: ["advertising", "cinematic", "fashion"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/luxury-perfume-commercial-with-elegant-woman?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/AIwithRubii/status/2125120420525564092"
 created_at: "2026-11-24"
@@ -22,7 +22,7 @@ created_at: "2026-11-24"
 
 <a href="https://ahaprompt.app/prompt/luxury-perfume-commercial-with-elegant-woman?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1795532316666-ykva7d.jpg" width="520" alt="Luxury Perfume Commercial With Elegant Woman" /></a>
 
-> 🎬 Video preview (0:16). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/luxury-perfume-commercial-with-elegant-woman?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+> 🎬 Video preview. [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/luxury-perfume-commercial-with-elegant-woman?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
 
 ## Prompt
 

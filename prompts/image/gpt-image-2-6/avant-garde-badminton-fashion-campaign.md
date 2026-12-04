@@ -6,7 +6,7 @@ model: "gpt-image-2-6"
 model_name: "GPT Image 2.6"
 provider: "OpenAI"
 categories: ["advertising", "fashion", "surreal"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/avant-garde-badminton-fashion-campaign?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/Goodmanprotocol/status/2124756790143488011"
 created_at: "2026-11-24"

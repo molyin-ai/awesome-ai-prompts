@@ -6,7 +6,7 @@ model: "seedance-2-5"
 model_name: "Seedance 2.5"
 provider: "ByteDance"
 categories: ["cinematic", "fashion", "realistic"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/skatepark-lifestyle-vlog-cinematic?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/ItsEiraXa/status/2126882536320020652"
 created_at: "2026-11-29"

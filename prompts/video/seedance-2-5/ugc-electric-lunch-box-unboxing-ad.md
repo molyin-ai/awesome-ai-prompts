@@ -6,7 +6,7 @@ model: "seedance-2-5"
 model_name: "Seedance 2.5"
 provider: "ByteDance"
 categories: ["advertising", "cinematic", "realistic"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/ugc-electric-lunch-box-unboxing-ad?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/abs_crea8or/status/2126563501485199460"
 created_at: "2026-11-29"

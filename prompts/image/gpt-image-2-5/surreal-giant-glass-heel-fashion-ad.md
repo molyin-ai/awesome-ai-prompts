@@ -6,7 +6,7 @@ model: "gpt-image-2-5"
 model_name: "GPT Image 2.5"
 provider: "OpenAI"
 categories: ["cinematic", "fashion", "surreal"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/surreal-giant-glass-heel-fashion-ad?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/Just_Anika_Here/status/2125960268501127246"
 created_at: "2026-11-29"

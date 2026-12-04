@@ -6,7 +6,7 @@ model: "seedance-2-5"
 model_name: "Seedance 2.5"
 provider: "ByteDance"
 categories: ["cinematic", "steampunk", "surreal"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/miniature-civilization-inside-pocket-watch?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/itxabdullaa/status/2125206906918838398"
 created_at: "2026-11-24"
@@ -22,7 +22,7 @@ created_at: "2026-11-24"
 
 <a href="https://ahaprompt.app/prompt/miniature-civilization-inside-pocket-watch?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1795532245489-8hs8c5.jpg" width="520" alt="Miniature Civilization Inside Pocket Watch" /></a>
 
-> 🎬 Video preview (0:10). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/miniature-civilization-inside-pocket-watch?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+> 🎬 Video preview. [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/miniature-civilization-inside-pocket-watch?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
 
 ## Prompt
 

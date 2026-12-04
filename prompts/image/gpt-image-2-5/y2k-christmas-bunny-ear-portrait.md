@@ -6,7 +6,7 @@ model: "gpt-image-2-5"
 model_name: "GPT Image 2.5"
 provider: "OpenAI"
 categories: ["fashion", "portrait", "vintage"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/y2k-christmas-bunny-ear-portrait?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/antrospike/status/2127832606637256951"
 created_at: "2026-12-01"

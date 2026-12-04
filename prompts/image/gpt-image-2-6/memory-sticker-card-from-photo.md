@@ -6,7 +6,7 @@ model: "gpt-image-2-6"
 model_name: "GPT Image 2.6"
 provider: "OpenAI"
 categories: ["minimalist", "poster", "vintage"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/memory-sticker-card-from-photo?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/Just_sharon7/status/2124824781715624023"
 created_at: "2026-11-24"

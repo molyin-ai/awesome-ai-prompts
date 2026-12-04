@@ -6,7 +6,7 @@ model: "seedance-2-5"
 model_name: "Seedance 2.5"
 provider: "ByteDance"
 categories: ["cinematic", "music-video", "realistic"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/matrix-style-bullet-dodge-cinematic-action?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/Israa_Ali2077/status/2126375143324725731"
 created_at: "2026-11-29"

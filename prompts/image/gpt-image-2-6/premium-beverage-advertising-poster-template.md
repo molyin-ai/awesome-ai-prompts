@@ -6,7 +6,7 @@ model: "gpt-image-2-6"
 model_name: "GPT Image 2.6"
 provider: "OpenAI"
 categories: ["advertising", "poster", "product-photography"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/premium-beverage-advertising-poster-template?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/Maercihh/status/2128117483643252890"
 created_at: "2026-12-02"

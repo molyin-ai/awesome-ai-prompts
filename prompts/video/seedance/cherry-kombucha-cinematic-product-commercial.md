@@ -6,7 +6,7 @@ model: "seedance"
 model_name: "Seedance 2.0"
 provider: "ByteDance"
 categories: ["advertising", "cinematic", "food"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/cherry-kombucha-cinematic-product-commercial?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/AIwithRubii/status/2127432001581899847"
 created_at: "2026-11-30"

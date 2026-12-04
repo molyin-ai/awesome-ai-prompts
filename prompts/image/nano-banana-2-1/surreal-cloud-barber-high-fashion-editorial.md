@@ -6,7 +6,7 @@ model: "nano-banana-2-1"
 model_name: "Nano Banana 2.1"
 provider: "Google"
 categories: ["cinematic", "fashion", "surreal"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/surreal-cloud-barber-high-fashion-editorial?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/DeepBlueX0/status/2124351549480866153"
 created_at: "2026-11-24"

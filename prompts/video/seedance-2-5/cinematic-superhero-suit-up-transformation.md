@@ -6,7 +6,7 @@ model: "seedance-2-5"
 model_name: "Seedance 2.5"
 provider: "ByteDance"
 categories: ["character", "cinematic", "realistic"]
-featured: false
+featured: true
 ahaprompt_url: "https://ahaprompt.app/prompt/cinematic-superhero-suit-up-transformation?utm_source=github&utm_medium=awesome-ai-prompts"
 source_url: "https://x.com/mrdejie/status/2125147193392976224"
 created_at: "2026-11-24"
@@ -22,7 +22,7 @@ created_at: "2026-11-24"
 
 <a href="https://ahaprompt.app/prompt/cinematic-superhero-suit-up-transformation?utm_source=github&utm_medium=awesome-ai-prompts"><img src="https://cdn.ahaprompt.app/harvest-media/import-1795532288089-r6dhye.jpg" width="520" alt="Cinematic Superhero Suit-Up Transformation" /></a>
 
-> 🎬 Video preview (0:20). [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/cinematic-superhero-suit-up-transformation?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
+> 🎬 Video preview. [Watch full HD video on AhaPrompt](https://ahaprompt.app/prompt/cinematic-superhero-suit-up-transformation?utm_source=github&utm_medium=awesome-ai-prompts) or use the **Try This Prompt in Molyin** button above.
 
 ## Prompt
 
